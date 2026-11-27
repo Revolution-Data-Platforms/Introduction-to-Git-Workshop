@@ -41,11 +41,12 @@ Checkpoint setup:
 Ask attendees beforehand:
 
 - [ ] Install Git from git-scm.com and confirm `git --version` shows 2.28 or newer.
-- [ ] Install Python 3 and confirm `python --version`.
-- [ ] Create a GitHub account.
+- [ ] Install Python 3 and confirm `python --version`, or `py --version` on Windows.
+- [ ] Have a text editor ready. On Windows, use VS Code or Notepad, because `nano` works only in Git Bash.
+- [ ] Create a GitHub account, sign in at github.com and check that you can create a repository. Company-managed GitHub accounts may block personal repositories or collaborators, so use a personal account if yours does.
 - [ ] Windows attendees can use PowerShell or Git Bash. Both work with Git for Windows.
 - [ ] Have a phone or second device ready for the quiz, because the screen is full of terminal and tutorial windows.
-- [ ] Attendees can pair up for the Section 11 review step.
+- [ ] Attendees can pair up for the Section 11 review step. Pairs swap GitHub usernames so they can add each other as collaborators.
 
 ## 3. Timing and structure
 
@@ -179,8 +180,10 @@ Then run the branch, change, commit and push steps as normal, using the same rem
 ```bash
 git switch main
 git merge feature/refactor-calculator
+git push origin main
 git log --oneline --graph
 git branch -d feature/refactor-calculator
+git push origin --delete feature/refactor-calculator
 git fetch --prune
 ```
 

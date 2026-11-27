@@ -226,4 +226,4 @@ Deck slide 51. Run at the wrap-up.
 - C. The branch is already deleted on GitHub
 - D. Squash merges leave the branch unpushed
 
-Why: A squash merge adds one new commit to main and leaves your branch commits out of main's history, so Git thinks the branch is not merged. Check the pull request is merged, then use git branch -D.
+Why: A squash merge adds one new commit to main and leaves your branch commits out of main's history, so Git cannot see that the branch was merged. In the tutorial's order, git branch -d warns and still deletes the branch. If Git refuses with "not fully merged" instead, check the pull request is merged, then use git branch -D.
