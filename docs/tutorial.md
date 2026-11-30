@@ -112,7 +112,7 @@ Git tracks files through three areas: the working directory, the staging area an
 
 ### Create the File
 
-Create `main.py` in the `git-workshop-demo` folder with your editor.
+Create `main.py` in the `git-workshop-demo` folder with your editor. If you prefer menus, use File > New in your editor and save the file as `main.py` in `git-workshop-demo`.
 
 **Git Bash, macOS or Linux**
 
@@ -124,8 +124,10 @@ nano main.py
 **Windows PowerShell**
 
 ```powershell
-# nano does not work in PowerShell. Use VS Code or Notepad.
+# nano does not work in PowerShell. Use VS Code, Edit, Notepad++ or Notepad.
 code main.py
+# Or, in the terminal: edit main.py (Windows 11 25H2 or newer, or winget install Microsoft.Edit; Ctrl+S saves, Ctrl+Q quits)
+# Or: start notepad++ main.py
 # Or: notepad main.py
 ```
 
