@@ -2,7 +2,7 @@
 
 Fourteen "Rewind" questions for the workshop deck. Each one covers an earlier part than the one being taught, never the current one, so it doubles as spaced practice. Questions are conceptual and do not depend on command syntax.
 
-The quiz is built in the Introduction to Git Workshop Mentimeter, on slides 10 to 27, after the self-assessment and the warm-up question, in the launch order below, so a single leaderboard builds up across the whole session. See the setup checklist in [presenter-guide.md](presenter-guide.md).
+The quiz is built in the Introduction to Git Workshop Mentimeter, on slides 11 to 30, after the self-assessment and the warm-up question, in the launch order below, so a single leaderboard builds up across the whole session. See the setup checklist in [presenter-guide.md](presenter-guide.md).
 
 ## When to run them
 
@@ -15,11 +15,15 @@ Run the questions in three batches, each about the part just finished:
 In the Introduction to Git Workshop Mentimeter, slide 1 is the title, the self-assessment is on slides 2 to 6, and the warm-up question is on slide 7, followed by a leaderboard on slide 8. Run them, then park on slide 9 until Part 2.
 
 - Slide 9: "Back to the workshop" text slide. Park here until Part 2.
-- Slides 10 to 14: questions 1 to 5, then slide 15, a leaderboard.
-- Slide 16: text slide. Park here until Part 3.
-- Slides 17 and 18: questions 6 and 7, then slide 19, a leaderboard.
-- Slide 20: text slide. Park here until the wrap-up.
-- Slides 21 to 27: questions 8 to 14, then slide 28, the final leaderboard.
+- Slide 10: audience Q&A slide.
+- Slides 11 to 15: questions 1 to 5, then slide 16, a leaderboard.
+- Slide 17: text slide. Park here until Part 3.
+- Slide 18: audience Q&A slide.
+- Slides 19 and 20: questions 6 and 7, then slide 21, a leaderboard.
+- Slide 22: text slide. Park here until the wrap-up.
+- Slide 23: audience Q&A slide.
+- Slides 24 to 30: questions 8 to 14, then slide 31, the final leaderboard.
+- Slide 32: audience Q&A slide, for the close.
 
 The text slides give you a safe place to stop between batches, so the next questions are not shown early. In Mentimeter, a question's Add leaderboard switch creates the leaderboard slide straight after it. It is on for the warm-up and questions 5, 7 and 14, and off for every other question. Leave the switches as they are: turning one off deletes its leaderboard slide, and turning on the others adds a leaderboard after every question, which costs several minutes.
 
@@ -33,7 +37,7 @@ The quiz is already built in the Introduction to Git Workshop presentation. To r
 
 1. Create one presentation in a free Mentimeter account and add 14 **Select Answer** slides from the **Quiz Competition** section (the scored multiple choice type), in the order below.
 2. Paste the question and the four options exactly as written. Mark the correct option from the [answer key](#answer-key) and set the timer to 15 seconds. Switch Add leaderboard on only for the last question of each batch (questions 5, 7 and 14), which adds a leaderboard slide straight after it.
-3. Keep scoring on. Add a "Back to the workshop" text slide before each batch.
+3. Keep scoring on. Add a "Back to the workshop" text slide and then an audience Q&A slide before each batch, and another Q&A slide after the final leaderboard.
 4. The self-assessment, warm-up and 14 Rewind slides show the join code 1509 1500. If the code changes, or you rebuild the presentation, copy the new code into the slides with Find and Replace in PowerPoint. If you rebuild, also replace the QR code, because it links to the old presentation.
 5. Rehearse alone, on one device. Every participant counts toward the free plan's monthly limit of 50, so avoid rehearsing with colleagues. Check Mentimeter's current free plan limits before the session.
 
@@ -47,22 +51,22 @@ Create the same 14 questions in advance under **Polls** in the Teams meeting, us
 
 The questions show no answers, so you can share or project this list. The answers are in the [answer key](#answer-key) at the end.
 
-| Launch order | Slide | Covers |
-| --- | --- | --- |
-| 1 | 19 | Section 1 |
-| 2 | 20 | Section 2 |
-| 3 | 21 | Section 3 |
-| 4 | 22 | Section 4 |
-| 5 | 23 | Conventional Commits |
-| 6 | 32 | Section 5 |
-| 7 | 33 | Section 6 |
-| 8 | 47 | Section 7 |
-| 9 | 48 | Section 8 |
-| 10 | 49 | Section 10 |
-| 11 | 50 | Section 11 |
-| 12 | 51 | Section 12 (pulling) |
-| 13 | 52 | Section 12 (deleting the branch) |
-| 14 | 53 | Section 12 (cloning) |
+| Launch order | Deck slide | Mentimeter slide | Covers |
+| --- | --- | --- | --- |
+| 1 | 19 | 11 | Section 1 |
+| 2 | 20 | 12 | Section 2 |
+| 3 | 21 | 13 | Section 3 |
+| 4 | 22 | 14 | Section 4 |
+| 5 | 23 | 15 | Conventional Commits |
+| 6 | 32 | 19 | Section 5 |
+| 7 | 33 | 20 | Section 6 |
+| 8 | 47 | 24 | Section 7 |
+| 9 | 48 | 25 | Section 8 |
+| 10 | 49 | 26 | Section 10 |
+| 11 | 50 | 27 | Section 11 |
+| 12 | 51 | 28 | Section 12 (pulling) |
+| 13 | 52 | 29 | Section 12 (deleting the branch) |
+| 14 | 53 | 30 | Section 12 (cloning) |
 
 ### Question 1: Section 1
 
