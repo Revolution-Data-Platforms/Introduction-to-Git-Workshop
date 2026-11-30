@@ -17,7 +17,7 @@ By the end of this workshop, you will be able to:
 
 ## Prerequisites
 
-- Git 2.28 or newer. Check with `git --version`. Install the latest version from [git-scm.com](https://git-scm.com).
+- Git 2.28 or newer. Check with `git --version`, which prints the installed version. Install the latest version from [git-scm.com](https://git-scm.com).
 - A [GitHub](https://github.com) account
 - A text editor (VS Code, Notepad++, nano, vim or similar)
 - Python 3. Check with `python --version`. On macOS and Linux you may need `python3 --version`. On Windows you may need `py --version`.
@@ -44,14 +44,16 @@ Git attaches a name and email address to every commit. Set them once per compute
 ### Commands to Run
 
 ```bash
-# Your name and email (replace with your own)
+# Your name and email (replace with your own).
+# --global saves the setting for your user account, so every repository on this computer uses it
+# and you only set it once. Without --global, it would apply only to the current repository.
 git config --global user.name "Your Name"
 git config --global user.email "your.email@example.com"
 
 # Make new repositories start on a branch called main
 git config --global init.defaultBranch main
 
-# Verify
+# Verify. --list prints every setting, so you can check what you just set
 git config --global --list
 ```
 
@@ -84,14 +86,15 @@ git init
 **Git Bash, macOS or Linux**
 
 ```bash
-# Show hidden files, including .git
+# Show hidden files, including .git. -l lists details and -a includes hidden files,
+# which you need because .git is hidden
 ls -la
 ```
 
 **Windows PowerShell**
 
 ```powershell
-# Show hidden files, including .git
+# Show hidden files, including .git. -Force includes hidden items, which you need because .git is hidden
 Get-ChildItem -Force
 ```
 
@@ -176,9 +179,10 @@ A commit is a snapshot of your staged changes, with a message, an author and a d
 ### Commands to Run
 
 ```bash
+# -m gives the message here, so Git does not open an editor
 git commit -m "feat: add basic calculator"
 
-# One line per commit
+# --oneline shows one line per commit (short ID and message), so the history is easy to scan
 git log --oneline
 
 # Full details
@@ -294,7 +298,9 @@ Classic tokens with the `repo` scope also still work, but they cover all your re
 ### Alternative: SSH Key
 
 ```bash
-# Generate a key (press Enter to accept the default location)
+# Generate a key (press Enter to accept the default location).
+# -t chooses the key type: ed25519 is modern, short and secure.
+# -C adds a comment, usually your email, so you can tell your keys apart on GitHub.
 ssh-keygen -t ed25519 -C "your.email@example.com"
 ```
 
@@ -303,7 +309,9 @@ If `ssh-keygen` says the file already exists and asks `Overwrite (y/n)?`, type `
 **Git Bash, macOS or Linux**
 
 ```bash
-# Start the agent and add the key
+# Start the agent and add the key.
+# -s makes ssh-agent print its settings as shell commands, and eval runs them,
+# so ssh-add in this terminal can find the agent.
 eval "$(ssh-agent -s)"
 ssh-add ~/.ssh/id_ed25519
 
@@ -318,6 +326,7 @@ On macOS, copy the key with `pbcopy < ~/.ssh/id_ed25519.pub`. In Git Bash, use `
 The `ssh-agent` service is turned off on a new Windows install, and turning it on needs administrator rights. Do this once, in a PowerShell window opened with **Run as administrator**:
 
 ```powershell
+# -StartupType Automatic starts the agent every time Windows starts, so you only do this once
 Get-Service ssh-agent | Set-Service -StartupType Automatic
 Start-Service ssh-agent
 ```
@@ -342,6 +351,8 @@ Then in GitHub, open **Settings > SSH and GPG keys > New SSH key**, paste the pu
 ```bash
 ssh -T git@github.com
 ```
+
+`-T` tells SSH not to open a terminal session. GitHub does not offer one, so this only checks that your key works.
 
 You should see a message that starts with "Hi your-username! You've successfully authenticated". If port 22 is blocked on your network, GitHub supports SSH over port 443 using `ssh.github.com`. See [Using SSH over the HTTPS port](https://docs.github.com/en/authentication/troubleshooting-ssh/using-ssh-over-the-https-port).
 
@@ -369,14 +380,17 @@ You already have a local repository with a commit. You will link it to the empty
 # Link (replace with your own URL: HTTPS or SSH)
 git remote add origin https://github.com/you/git-workshop-demo.git
 
-# Make sure the branch is called main (safe if it already is)
+# Make sure the branch is called main (safe if it already is).
+# -M renames the current branch, even if a branch with the new name already exists.
 git branch -M main
 
-# Push and set main to track origin/main
+# Push and set main to track origin/main.
+# -u (--set-upstream) remembers origin/main, so later a plain git push or git pull is enough.
 git push -u origin main
 
-# Verify
+# Verify. -v shows the URL of each remote, so you can check origin points at your repository.
 git remote -v
+# -vv shows which remote branch each local branch tracks, so you can check -u worked
 git branch -vv
 ```
 
@@ -408,10 +422,10 @@ A branch is a separate line of work. Changes on a branch do not affect `main` un
 ```bash
 git branch
 
-# Create a branch and switch to it (Git 2.23 or newer)
+# Create a branch and switch to it (Git 2.23 or newer). -c means create, so one command does both.
 git switch -c feature/refactor-calculator
 
-# Older equivalent
+# Older equivalent: -b means new branch. You will still see it in older guides.
 # git checkout -b feature/refactor-calculator
 
 git branch
@@ -511,7 +525,7 @@ git commit -m "feat(calculator): accept user input" -m "Split the code into add(
 git log --oneline
 ```
 
-Each `-m` adds a paragraph: the first is the subject line and the second holds the details.
+Each `-m` adds a paragraph: the first is the subject line and the second holds the details. Two `-m` flags give the commit a body without opening an editor.
 
 The change adds new behaviour, which is reading input, so its type is `feat` and not `refactor`, even though the branch is called `feature/refactor-calculator`. Branch names describe the work, commit types describe the effect.
 
@@ -528,9 +542,12 @@ On Windows, `git add` may print "warning: in the working copy of 'main.py', LF w
 ### Commands to Run
 
 ```bash
+# -u sets up tracking for the new branch, so later a plain git push is enough
 git push -u origin feature/refactor-calculator
 
+# -r lists remote-tracking branches, so you can check the branch reached GitHub
 git branch -r
+# -vv shows which remote branch each local branch tracks
 git branch -vv
 ```
 
@@ -587,6 +604,8 @@ This refactoring makes the code more maintainable, reusable, and user-friendly.
 gh pr create --base main --head feature/refactor-calculator --title "feat(calculator): accept user input" --body "Refactors main.py into functions with input validation. Tested: 5 and 3 give 8, 2.5 and 1.5 give 4.0, abc shows an error."
 ```
 
+`--base` is the branch to merge into and `--head` is the branch with your changes, the same as **base** and **compare** in the web form. `--title` and `--body` fill in the pull request, so the command does not stop to ask for them.
+
 ## Section 11: Review and Merge the Pull Request (11 of 12)
 
 ### Review on GitHub
@@ -633,7 +652,9 @@ git merge feature/refactor-calculator
 git push origin main
 ```
 
-Here `main` has not moved since you made the branch, so Git does a fast-forward. It moves `main` to the branch's latest commit and creates no merge commit. Add `--no-ff --no-edit` to force a merge commit without opening an editor. When you push, GitHub marks the pull request as merged.
+Here `main` has not moved since you made the branch, so Git does a fast-forward. It moves `main` to the branch's latest commit and creates no merge commit. When you push, GitHub marks the pull request as merged.
+
+To keep a record that the branch existed, add two flags: `git merge --no-ff --no-edit feature/refactor-calculator`. `--no-ff` (no fast-forward) makes Git create a merge commit even though it could just move `main`. `--no-edit` accepts the message Git prepares, "Merge branch 'feature/refactor-calculator'". Without it, Git opens your editor to confirm the message, and the default editor on many installs is Vim, which is hard to exit if you have not used it.
 
 ### Key Concepts
 
@@ -647,17 +668,21 @@ Here `main` has not moved since you made the branch, so Git does a fast-forward.
 ```bash
 git switch main
 git pull
+# --graph draws lines that show where branches split and merge
 git log --oneline --graph
 
-# Delete the local branch
+# Delete the local branch. -d is the safe delete (see below)
 git branch -d feature/refactor-calculator
 
-# Delete the remote branch (or use GitHub's "Delete branch" button on the PR)
+# Delete the remote branch (or use GitHub's "Delete branch" button on the PR).
+# --delete is needed because git branch -d only deletes your local copy.
 git push origin --delete feature/refactor-calculator
 
-# Tidy up stale remote-tracking branches
+# Tidy up stale remote-tracking branches. --prune removes origin/... names
+# for branches that no longer exist on GitHub, so git branch -a stays accurate.
 git fetch --prune
 
+# -a lists local and remote-tracking branches, so you can check the branch is gone from both
 git branch -a
 ```
 
@@ -731,13 +756,14 @@ You now have two copies of the same repository on your computer, and both are li
 | --- | --- | --- |
 | `error: src refspec main does not match any` | No commit exists on a branch called main, or your branch has a different name (for example master). | Run `git status` and `git log --oneline`. Make a commit if there is none. Run `git branch -M main`, then push again. |
 | `error: remote origin already exists` | You already ran `git remote add origin`. | Change the URL with `git remote set-url origin` followed by your URL, for example `git remote set-url origin https://github.com/you/git-workshop-demo.git`. |
-| `Updates were rejected` or `failed to push some refs` on the first push | The GitHub repository was created with a README, so it has a commit you do not have. | Run `git pull --rebase origin main`, then `git push -u origin main`. |
+| `Updates were rejected` or `failed to push some refs` on the first push | The GitHub repository was created with a README, so it has a commit you do not have. | Run `git pull --rebase origin main`, then `git push -u origin main`. `--rebase` puts your commits on top of GitHub's, so your history stays a straight line with no extra merge commit. |
 | Password authentication rejected, or `Authentication failed` | GitHub does not accept account passwords for Git. | Sign in through Git Credential Manager, or paste a personal access token as the password, or use SSH. |
 | `Permission denied (publickey)` | Your SSH key is not added to GitHub or not loaded in the agent. | Add the public key in GitHub settings, run `ssh-add`, and test with `ssh -T git@github.com`. |
 | `ls -la` in PowerShell: "A parameter cannot be found that matches parameter name 'la'" | `ls` in PowerShell is an alias for `Get-ChildItem`. | Use `Get-ChildItem -Force`, or run the command in Git Bash. |
 | `error: the branch '<branch>' is not fully merged` | Squash or Rebase merge created new commits on `main`, and the remote branch is already deleted or pruned, so Git cannot see that the branch was merged. | Confirm the PR shows as merged on GitHub, then use `git branch -D` with the branch name, for example `git branch -D feature/refactor-calculator`. |
 | `error: unable to delete 'branch': remote ref does not exist` | The remote branch is already deleted. | Run `git fetch --prune`. |
 | `fatal: destination path 'git-workshop-demo' already exists and is not an empty directory` | You ran `git clone` in a folder that already has a `git-workshop-demo` folder, such as the folder where you made your original repository. | Make a separate folder and clone inside it: `mkdir clone-practice`, then `cd clone-practice`, then `git clone` again. If `clone-practice` already holds a clone from an earlier try, give the new copy a different name instead, for example `git clone https://github.com/you/git-workshop-demo.git git-workshop-demo-2`. |
+| `CONFLICT (content): Merge conflict in main.py` and `Automatic merge failed` | Both branches changed the same lines since they split, so Git cannot choose between them. | Follow the [merge conflict appendix](#appendix-optional-resolve-a-merge-conflict): edit the file and delete the marker lines. Then run `git add` with the file name, for example `git add main.py`, and `git commit --no-edit`. To start over, run `git merge --abort`. |
 | Your branch is called `master` | Git is older than 2.28 or `init.defaultBranch` is not set. | Run `git branch -M main`. Update Git and set `init.defaultBranch`. |
 
 ## What You Accomplished
@@ -756,26 +782,32 @@ You now have two copies of the same repository on your computer, and both are li
 ### Viewing Information
 
 ```bash
+# -v also shows the staged changes line by line
 git status -v
+# --all includes every branch, not only the current one
 git log --graph --oneline --all
-# Needs at least two commits
+# Compare the previous commit with the current one. HEAD~1 means one commit before HEAD.
+# Needs at least two commits.
 git diff HEAD~1 HEAD
+# --name-only lists only the changed file names, without the changes
 git show --name-only <commit-hash>
 ```
 
 ### Undoing Changes
 
 ```bash
-# Unstage a file (keeps your edits)
+# Unstage a file (keeps your edits). --staged acts on the staging area only.
 git restore --staged <file>
 
 # Discard edits in a file. WARNING: this permanently discards your changes.
 git restore <file>
 
-# Undo the last commit and keep its changes staged
+# Undo the last commit and keep its changes staged, for example to fix the message.
+# --soft moves the branch back and leaves your files and staging area alone.
 git reset --soft HEAD~1
 
 # Undo the last commit and DELETE its changes. WARNING: this deletes work and is hard to recover.
+# --hard moves the branch back and overwrites your files to match.
 git reset --hard HEAD~1
 ```
 
@@ -785,25 +817,189 @@ git reset --hard HEAD~1
 # Fetch changes without merging
 git fetch origin
 
-# Pull with rebase instead of merge
+# Pull with rebase instead of merge. --rebase puts your local commits on top of
+# the ones you download, so the history stays a straight line.
 git pull --rebase origin main
 
-# Push all branches
+# Push all branches. --all pushes every local branch, not only the current one.
 git push --all origin
 ```
 
 ### Branch Management
 
 ```bash
-# Rename the current branch
+# Rename the current branch. Lowercase -m refuses if the new name exists; -M overwrites it.
 git branch -m new-name
 
-# Create a branch from a specific commit
+# Create a branch from a specific commit. -c means create.
 git switch -c new-branch <commit-hash>
 
-# Force delete a branch (even if not merged)
+# Force delete a branch (even if not merged). -D is short for --delete --force.
 git branch -D branch-name
 ```
+
+## Appendix: Optional: Resolve a Merge Conflict
+
+This appendix is an intermediate topic and is not part of the main route. Do it after Section 12, in your own `git-workshop-demo` repository. Either copy works: your original folder, or the clone in `clone-practice` where Section 12 ends.
+
+Git merges most changes for you. It stops with a **merge conflict** when both branches changed the same lines since they split, because it cannot tell which version you want. Conflicts are a normal part of working in a team, and you resolve them by editing the file yourself.
+
+In this exercise you create a conflict on purpose. You change the same line of `main.py` in two different ways: once on a new branch and once on `main`. On a team, the change on `main` would usually arrive from someone else's merged pull request.
+
+![Diagram of a merge conflict: commit A has the original line, commit B on main and commit C on feature/equation-result each change that line differently, so git merge stops with a conflict](../presentation/diagrams/merge-conflict.drawio.svg)
+
+### Change the Line on a Branch
+
+```bash
+git switch main
+git pull
+git switch -c feature/equation-result
+```
+
+Open `main.py` in your editor. Near the end of `main()`, change this line:
+
+```python
+        print(f"The sum of {x} and {y} is: {result}")
+```
+
+to this, keeping the same indentation:
+
+```python
+        print(f"{x} + {y} = {result}")
+```
+
+Save the file, then commit:
+
+```bash
+git commit -am "feat(calculator): show the sum as an equation"
+```
+
+`git commit -a` stages every tracked file that changed, so you can skip `git add` here.
+
+### Change the Same Line on main
+
+```bash
+git switch main
+```
+
+`main.py` shows the original line again. Change the same line to this:
+
+```python
+        print(f"Result: {result}")
+```
+
+Save the file, then commit:
+
+```bash
+git commit -am "feat(calculator): shorten the result message"
+```
+
+### Merge and See the Conflict
+
+```bash
+git merge feature/equation-result
+git status
+```
+
+Git prints:
+
+```
+Auto-merging main.py
+CONFLICT (content): Merge conflict in main.py
+Automatic merge failed; fix conflicts and then commit the result.
+```
+
+`git status` says "You have unmerged paths" and lists `main.py` as "both modified". Open `main.py`. Git has written both versions into the file, between marker lines:
+
+```
+<<<<<<< HEAD
+        print(f"Result: {result}")
+=======
+        print(f"{x} + {y} = {result}")
+>>>>>>> feature/equation-result
+```
+
+- Between `<<<<<<< HEAD` and `=======` is your current branch, `main`.
+- Between `=======` and `>>>>>>>` is the branch you are merging in.
+
+The rest of the file merged without a problem.
+
+### Resolve the Conflict
+
+![Diagram of resolving a merge conflict: Git writes both versions of the line into main.py between marker lines, you keep the text you want and delete the markers, then git add and git commit create merge commit M with parents B and C](../presentation/diagrams/merge-conflict-resolution.drawio.svg)
+
+1. Decide what the line should say. You can keep one side, keep both or write something new. For this exercise, keep the equation.
+2. Delete the other version and all three marker lines. The end of `main()` should look like this, with no `<<<<<<<`, `=======` or `>>>>>>>` lines left:
+
+```python
+        result = add(x, y)
+        print(f"{x} + {y} = {result}")
+```
+
+3. Save the file, run it to check it still works, then finish the merge:
+
+```bash
+python main.py
+
+# Mark the conflict as resolved
+git add main.py
+git status
+
+# Finish the merge with the message Git prepared, without opening an editor
+git commit --no-edit
+
+# --graph draws the two lines of work joining at the merge commit
+git log --oneline --graph
+```
+
+When Git stops a merge for a conflict, it saves a ready-made message, "Merge branch 'feature/equation-result'". `--no-edit` tells `git commit` to use that message as it is. Without `--no-edit`, Git opens your editor so you can confirm or change it, and on many installs that editor is Vim, which is hard to exit if you have not used it. The default message is fine for a merge.
+
+Because no editor runs, Git also keeps two lines that the editor would normally remove: `# Conflicts:` and the name of the file. `git log` shows them in the merge commit's message. This is normal, and it records which file had the conflict.
+
+VS Code highlights conflicts and shows **Accept Current Change**, **Accept Incoming Change** and **Accept Both Changes** above each one. Current means your branch, `main`, and incoming means the branch you are merging in. These buttons edit the file for you. You still run `git add` and `git commit` afterwards.
+
+### Expected Output
+
+- After `git add`, `git status` says "All conflicts fixed but you are still merging".
+- `git commit --no-edit` creates a merge commit called "Merge branch 'feature/equation-result'".
+- `git log --oneline --graph` shows the two commits side by side, joined by the merge commit.
+
+### Clean Up
+
+```bash
+git branch -d feature/equation-result
+git push origin main
+```
+
+The push updates `main` on GitHub directly, without a pull request. That is fine in your own practice repository. On a team, `main` is usually protected and changes reach it only through pull requests.
+
+### Changed Your Mind?
+
+Until you run `git commit`, `git merge --abort` puts every file back the way it was before `git merge`. Use it if the conflict looks wrong or you want to try again.
+
+### When a Pull Request Has a Conflict
+
+On GitHub, a pull request whose branch conflicts with `main` shows "This branch has conflicts that must be resolved", and the merge button is disabled. Resolve it on your branch, then push:
+
+```bash
+git switch main
+git pull
+git switch feature/your-branch
+git merge main
+# Resolve the conflict, then:
+git add <file>
+git commit --no-edit
+git push
+```
+
+The pull request updates and can be merged. For a small conflict, GitHub may also offer a **Resolve conflicts** button that lets you make the same edit in the browser.
+
+### Key Concepts
+
+- A conflict means two branches changed the same lines. Git merges every other change automatically.
+- Git never picks a side for you. You choose the final text, delete the markers, then `git add` and `git commit`.
+- `git merge --abort` cancels a merge that you have not committed yet.
+- Short branches and frequent pulls keep conflicts small.
 
 ## Appendix: Optional: Contribute Through a Fork
 
@@ -850,5 +1046,5 @@ git push origin main
 
 1. Test your understanding with the [check-in assessment](check-in-assessment.md).
 2. Practise the same workflow on a small project of your own.
-3. Learn more about rebasing, stashing and resolving merge conflicts.
+3. Try the merge conflict appendix if you skipped it, then learn more about rebasing and stashing.
 4. Read the [Pro Git book](https://git-scm.com/book) and the [GitHub Docs](https://docs.github.com).

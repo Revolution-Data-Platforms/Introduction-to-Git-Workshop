@@ -8,7 +8,7 @@ The deck includes spaced retrieval checkpoints: 14 "Rewind" questions and 3 "Dra
 
 | Format | Length | Deck | Attendee activity | Presenter activity |
 | --- | --- | --- | --- | --- |
-| Full workshop: hands-on, remote | About 2.5 hours including three short breaks, in a 3 hour booking | `presentation/introduction-to-git-workshop.pptx` and `presentation/introduction-to-git-workshop.pdf` (61 slides) | Follow `docs/tutorial.md` on their own machine, answer the Rewind questions and draw on a shared whiteboard. | Demo briefly, then let attendees work. Run the checkpoints. |
+| Full workshop: hands-on, remote | About 2.5 hours including three short breaks, in a 3 hour booking | `presentation/introduction-to-git-workshop.pptx` and `presentation/introduction-to-git-workshop.pdf` (63 slides) | Follow `docs/tutorial.md` on their own machine, answer the Rewind questions and draw on a shared whiteboard. | Demo briefly, then let attendees work. Run the checkpoints. |
 
 Deck file paths are relative to the repository root. The deck ships as a PowerPoint file and a PDF.
 
@@ -72,13 +72,15 @@ Each part follows the same pattern: a short demo, then a work block where attend
 | Part 3 work | 1:38 | 35 min | 45 | Attendees do Sections 7 to 12, including the clone step. |
 | Break | 2:13 | 5 min | 46 | Optional. The last break. Skip it if you are past about 2 hours 30 minutes. |
 | Wrap-up checkpoints | 2:18 | 14 min | 47 to 56 | Rewinds 8 to 14 (about 7 min) and Draw it: Part 3 (about 7 min). |
-| Close | 2:32 | 5 min | 57, 60, 61 | Troubleshooting, recap and questions. Undo commands and the fork route (slides 58 and 59) are optional. |
+| Close | 2:32 | 5 min | 57, 62, 63 | Troubleshooting, recap and questions. Undo commands, the fork route and merge conflicts (slides 58 to 61) are optional. |
 
 The plan ends at about 2:37. Start times assume every block uses its full time box.
 
 The blocks add up to about 2 hours 37 minutes, including three 5-minute breaks, which leaves about 23 minutes of the 3 hour booking as buffer. Without the breaks the plan is about 2 hours 22 minutes. The work blocks are 15, 20 and 35 minutes: Part 1 is a few short local commands, Part 2 depends mostly on signing in, and Part 3 has the most steps. The tutorial itself is estimated at 2 to 3 hours of hands-on time, and the work blocks give 70 minutes, so expect people to need more time, especially for signing in and Section 8. Use the buffer to extend a work block rather than cutting a checkpoint, and skip a break first if time is short. Anything unfinished can be completed afterwards with `docs/tutorial.md`.
 
-If you run long, skip the breaks, starting with the last one, and the optional slides 58 and 59, keep all three drawings, and trim the Rewinds to the ones that target the strongest misconceptions (3, 5, 8 and 11).
+If you run long, skip the breaks, starting with the last one, and the optional slides 58 to 61, keep all three drawings, and trim the Rewinds to the ones that target the strongest misconceptions (3, 5, 8 and 11).
+
+If you have about 15 minutes of buffer left at the close, run the optional merge conflict segment before the recap. Merge conflicts are an intermediate topic, so give it time only after the main route is done. Show slide 60 to explain how two branches that change the same line collide, then slide 61 to show the conflict markers and the fix, in about 5 minutes. Then give attendees about 10 minutes to work through the tutorial appendix "Optional: Resolve a Merge Conflict" in either copy of their `git-workshop-demo` repository, the original folder or the clone in `clone-practice`. If there is no time, point people to the appendix as follow-up practice.
 
 Running a part:
 
@@ -86,7 +88,7 @@ Running a part:
 2. Show the "Your turn" slide, start a timer and tell attendees to work through the tutorial. Ask them to type each command themselves and copy only fiddly items such as URLs, email addresses and the Section 8 code. Walk the Teams chat and answer questions.
 3. At the start of the next part, run the Rewind questions about the part before, then the drawing, then the next demo.
 
-The full deck runs to 61 slides in this order:
+The full deck runs to 63 slides in this order:
 
 | Slide | Title | Slide | Title |
 | --- | --- | --- | --- |
@@ -118,9 +120,10 @@ The full deck runs to 61 slides in this order:
 | 26 | Section 5: An empty GitHub repository | 57 | Troubleshooting |
 | 27 | Signing in to GitHub | 58 | Optional: Undo commands |
 | 28 | Section 6: Linking and pushing | 59 | Optional: contributing through a fork |
-| 29 | Your turn: Part 2 | 60 | Recap and next steps |
-| 30 | Break | 61 | Questions |
-| 31 | Part 3 divider |  |  |
+| 29 | Your turn: Part 2 | 60 | Optional: how a merge conflict happens |
+| 30 | Break | 61 | Optional: resolving a merge conflict |
+| 31 | Part 3 divider | 62 | Recap and next steps |
+|  |  | 63 | Questions |
 
 Checkpoint facilitation:
 
