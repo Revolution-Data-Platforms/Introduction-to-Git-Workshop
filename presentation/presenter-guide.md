@@ -2,13 +2,13 @@
 
 This guide supports the full workshop format for Revolution Data Platforms (RDP), a hands-on session paced for about 2.5 hours, including three short breaks, in a 3 hour booking, run remotely on Microsoft Teams. Every command below matches `docs/tutorial.md`, so attendees who follow the tutorial see the same commands in the same order.
 
-The deck includes spaced retrieval checkpoints: 13 "Rewind" questions and 3 "Draw it" group drawings on a shared whiteboard, for a small group of about 10 people. The question pack is in [quiz-questions.md](quiz-questions.md).
+The deck includes spaced retrieval checkpoints: 14 "Rewind" questions and 3 "Draw it" group drawings on a shared whiteboard, for a small group of about 10 people. The question pack is in [quiz-questions.md](quiz-questions.md).
 
 ## 1. Format at a glance
 
 | Format | Length | Deck | Attendee activity | Presenter activity |
 | --- | --- | --- | --- | --- |
-| Full workshop: hands-on, remote | About 2.5 hours including three short breaks, in a 3 hour booking | `presentation/introduction-to-git-workshop.pptx` and `presentation/introduction-to-git-workshop.pdf` (60 slides) | Follow `docs/tutorial.md` on their own machine, answer the Rewind questions and draw on a shared whiteboard. | Demo briefly, then let attendees work. Run the checkpoints. |
+| Full workshop: hands-on, remote | About 2.5 hours including three short breaks, in a 3 hour booking | `presentation/introduction-to-git-workshop.pptx` and `presentation/introduction-to-git-workshop.pdf` (61 slides) | Follow `docs/tutorial.md` on their own machine, answer the Rewind questions and draw on a shared whiteboard. | Demo briefly, then let attendees work. Run the checkpoints. |
 
 Deck file paths are relative to the repository root. The deck ships as a PowerPoint file and a PDF.
 
@@ -31,11 +31,11 @@ Presenter setup:
 Checkpoint setup:
 
 - [ ] **Mentimeter account.** Create a free account at mentimeter.com. The free plan allows 50 participants per month across all presentations. Check your account's current limit before the session, because Mentimeter's free plan terms depend on when the account was created.
-- [ ] **Check the quiz.** In the Introduction to Git Workshop Mentimeter, slide 1 is the title, the self-assessment is slides 2 to 6, the warm-up question is slide 7, and the 13 Rewind questions are on slides 10 to 26, with text slides and leaderboards between the batches. Add leaderboard is switched on only for the warm-up and questions 5, 7 and 13, which is what creates the leaderboard slides 8, 15, 19 and 27. Leave these switches as they are, because turning one off deletes its leaderboard slide. Open it and check the answers against [quiz-questions.md](quiz-questions.md). One presentation gives one leaderboard for the whole day.
+- [ ] **Check the quiz.** In the Introduction to Git Workshop Mentimeter, slide 1 is the title, the self-assessment is slides 2 to 6, the warm-up question is slide 7, and the 14 Rewind questions are on slides 10 to 27, with text slides and leaderboards between the batches. Add leaderboard is switched on only for the warm-up and questions 5, 7 and 14, which is what creates the leaderboard slides 8, 15, 19 and 28. Leave these switches as they are, because turning one off deletes its leaderboard slide. Open it and check the answers against [quiz-questions.md](quiz-questions.md). One presentation gives one leaderboard for the whole day.
 - [ ] **Rehearse alone.** Run through the quiz yourself on one device. Every participant counts toward the monthly 50, so do not rehearse with colleagues.
-- [ ] **Join code.** The self-assessment, warm-up and 13 Rewind slides show the join code 1509 1500. Before the session, check the code in Mentimeter's Share panel, and if it has changed, update the slides with Find and Replace in PowerPoint. The QR code opens the presentation's own link, so it does not depend on the code.
+- [ ] **Join code.** The self-assessment, warm-up and 14 Rewind slides show the join code 1509 1500. Before the session, check the code in Mentimeter's Share panel, and if it has changed, update the slides with Find and Replace in PowerPoint. The QR code opens the presentation's own link, so it does not depend on the code.
 - [ ] **Share the right tab.** Attendees answer at menti.com while you share the Mentimeter browser tab in Teams. Keep it open in its own tab or window. Run the self-assessment (Mentimeter slides 2 to 6), the warm-up question (slide 7) and its leaderboard (slide 8), then park on slide 9 until Part 2. During each Rewind batch, keep the Mentimeter tab shared and read the answers from the speaker notes or [quiz-questions.md](quiz-questions.md). Show the deck's Rewind slides only if Mentimeter fails.
-- [ ] **Teams Polls backup.** Before the meeting, create the same 13 questions as Multiple Choice Quiz polls in the meeting's Polls tab, so they are ready if Mentimeter fails. This poll type marks correct answers but has no points or leaderboard, so say the answer aloud. If Mentimeter fails at the start, skip the self-assessment and ask the warm-up question aloud.
+- [ ] **Teams Polls backup.** Before the meeting, create the same 14 questions as Multiple Choice Quiz polls in the meeting's Polls tab, so they are ready if Mentimeter fails. This poll type marks correct answers but has no points or leaderboard, so say the answer aloud. If Mentimeter fails at the start, skip the self-assessment and ask the warm-up question aloud.
 - [ ] **Whiteboard.** The drawings use Microsoft Whiteboard in the Teams meeting. Check that your Teams licence includes it. Start it in the meeting (Share, then Whiteboard) at the start of Part 2, and label three areas Part 1, Part 2 and Part 3 so each drawing has its own space. Test beforehand with a second person that attendees can edit the board, not just view it. If they cannot edit, ask them what to draw and draw it yourself.
 
 Ask attendees beforehand:
@@ -52,7 +52,7 @@ Ask attendees beforehand:
 
 The workshop is paced for about 2.5 hours, including three short breaks, and the rest of the 3 hour booking is buffer. The time boxes below are a guide, not a strict schedule: extend a work block when most people are still going.
 
-The plan has about 31 minutes of presenting (including the close, which is mostly questions), 70 minutes of hands-on work, 33 minutes of checkpoints, 7 minutes for the self-assessment and 15 minutes of breaks.
+The plan has about 31 minutes of presenting (including the close, which is mostly questions), 70 minutes of hands-on work, 34 minutes of checkpoints, 7 minutes for the self-assessment and 15 minutes of breaks.
 
 Each part follows the same pattern: a short demo, then a work block where attendees work through the tutorial sections on their own while you watch the Teams chat. The Rewind questions and the drawing run at the start of the next part and cover the part before it.
 
@@ -71,14 +71,14 @@ Each part follows the same pattern: a short demo, then a work block where attend
 | Part 3 demo | 1:30 | 8 min | 36 to 44 | Branches and merging, the pull request flow and a short demo of Sections 7 to 12, ending with cloning your repository. |
 | Part 3 work | 1:38 | 35 min | 45 | Attendees do Sections 7 to 12, including the clone step. |
 | Break | 2:13 | 5 min | 46 | Optional. The last break. Skip it if you are past about 2 hours 30 minutes. |
-| Wrap-up checkpoints | 2:18 | 13 min | 47 to 55 | Rewinds 8 to 13 (about 6 min) and Draw it: Part 3 (about 7 min). |
-| Close | 2:31 | 5 min | 56, 59, 60 | Troubleshooting, recap and questions. Undo commands and the fork route (slides 57 and 58) are optional. |
+| Wrap-up checkpoints | 2:18 | 14 min | 47 to 56 | Rewinds 8 to 14 (about 7 min) and Draw it: Part 3 (about 7 min). |
+| Close | 2:32 | 5 min | 57, 60, 61 | Troubleshooting, recap and questions. Undo commands and the fork route (slides 58 and 59) are optional. |
 
-The plan ends at about 2:36. Start times assume every block uses its full time box.
+The plan ends at about 2:37. Start times assume every block uses its full time box.
 
-The blocks add up to about 2 hours 36 minutes, including three 5-minute breaks, which leaves about 24 minutes of the 3 hour booking as buffer. Without the breaks the plan is about 2 hours 21 minutes. The work blocks are 15, 20 and 35 minutes: Part 1 is a few short local commands, Part 2 depends mostly on signing in, and Part 3 has the most steps. The tutorial itself is estimated at 2 to 3 hours of hands-on time, and the work blocks give 70 minutes, so expect people to need more time, especially for signing in and Section 8. Use the buffer to extend a work block rather than cutting a checkpoint, and skip a break first if time is short. Anything unfinished can be completed afterwards with `docs/tutorial.md`.
+The blocks add up to about 2 hours 37 minutes, including three 5-minute breaks, which leaves about 23 minutes of the 3 hour booking as buffer. Without the breaks the plan is about 2 hours 22 minutes. The work blocks are 15, 20 and 35 minutes: Part 1 is a few short local commands, Part 2 depends mostly on signing in, and Part 3 has the most steps. The tutorial itself is estimated at 2 to 3 hours of hands-on time, and the work blocks give 70 minutes, so expect people to need more time, especially for signing in and Section 8. Use the buffer to extend a work block rather than cutting a checkpoint, and skip a break first if time is short. Anything unfinished can be completed afterwards with `docs/tutorial.md`.
 
-If you run long, skip the breaks, starting with the last one, and the optional slides 57 and 58, keep all three drawings, and trim the Rewinds to the ones that target the strongest misconceptions (3, 5, 8 and 11).
+If you run long, skip the breaks, starting with the last one, and the optional slides 58 and 59, keep all three drawings, and trim the Rewinds to the ones that target the strongest misconceptions (3, 5, 8 and 11).
 
 Running a part:
 
@@ -86,47 +86,48 @@ Running a part:
 2. Show the "Your turn" slide, start a timer and tell attendees to work through the tutorial. Ask them to type each command themselves and copy only fiddly items such as URLs, email addresses and the Section 8 code. Walk the Teams chat and answer questions.
 3. At the start of the next part, run the Rewind questions about the part before, then the drawing, then the next demo.
 
-The full deck runs to 60 slides in this order:
+The full deck runs to 61 slides in this order:
 
 | Slide | Title | Slide | Title |
 | --- | --- | --- | --- |
-| 1 | Cover | 31 | Part 3 divider |
-| 2 | Session plan | 32 | Rewind 6 (Section 5) |
-| 3 | Before you start | 33 | Rewind 7 (Section 6) |
-| 4 | The workshop repository | 34 | Draw it: Part 2 |
-| 5 | How to use the materials | 35 | Model answer: Part 2 |
-| 6 | Self-assessment | 36 | Branches and merging |
-| 7 | Warm-up question | 37 | Section 7: Creating a branch |
-| 8 | Part 1 divider | 38 | Section 8: Changing and committing |
-| 9 | What Git does | 39 | Section 9: Pushing the branch |
-| 10 | The three areas | 40 | The pull request flow |
-| 11 | Section 1: Your Git identity | 41 | Section 10: Opening a pull request |
-| 12 | Section 2: Creating a repository | 42 | Section 11: Reviewing and merging |
-| 13 | Section 3: Staging files | 43 | Section 12: Cleaning up |
-| 14 | Section 4: Your first commit | 44 | Section 12: Cloning your repository |
-| 15 | Conventional Commits | 45 | Your turn: Part 3 |
-| 16 | Your turn: Part 1 | 46 | Break |
-| 17 | Break | 47 | Rewind 8 (Section 7) |
-| 18 | Part 2 divider | 48 | Rewind 9 (Section 8) |
-| 19 | Rewind 1 (Section 1) | 49 | Rewind 10 (Section 10) |
-| 20 | Rewind 2 (Section 2) | 50 | Rewind 11 (Section 11) |
-| 21 | Rewind 3 (Section 3) | 51 | Rewind 12 (Section 12) |
-| 22 | Rewind 4 (Section 4) | 52 | Rewind 13 (Section 12, cloning) |
-| 23 | Rewind 5 (Conventional Commits) | 53 | Draw it: Part 3 |
-| 24 | Draw it: Part 1 | 54 | Model answer: fast-forward and merge commit |
-| 25 | Model answer: Part 1 | 55 | Model answer: squash merge |
-| 26 | Section 5: An empty GitHub repository | 56 | Troubleshooting |
-| 27 | Signing in to GitHub | 57 | Optional: Undo commands |
-| 28 | Section 6: Linking and pushing | 58 | Optional: contributing through a fork |
-| 29 | Your turn: Part 2 | 59 | Recap and next steps |
-| 30 | Break | 60 | Questions |
+| 1 | Cover | 32 | Rewind 6 (Section 5) |
+| 2 | Session plan | 33 | Rewind 7 (Section 6) |
+| 3 | Before you start | 34 | Draw it: Part 2 |
+| 4 | The workshop repository | 35 | Model answer: Part 2 |
+| 5 | How to use the materials | 36 | Branches and merging |
+| 6 | Self-assessment | 37 | Section 7: Creating a branch |
+| 7 | Warm-up question | 38 | Section 8: Changing and committing |
+| 8 | Part 1 divider | 39 | Section 9: Pushing the branch |
+| 9 | What Git does | 40 | The pull request flow |
+| 10 | The three areas | 41 | Section 10: Opening a pull request |
+| 11 | Section 1: Your Git identity | 42 | Section 11: Reviewing and merging |
+| 12 | Section 2: Creating a repository | 43 | Section 12: Cleaning up |
+| 13 | Section 3: Staging files | 44 | Section 12: Cloning your repository |
+| 14 | Section 4: Your first commit | 45 | Your turn: Part 3 |
+| 15 | Conventional Commits | 46 | Break |
+| 16 | Your turn: Part 1 | 47 | Rewind 8 (Section 7) |
+| 17 | Break | 48 | Rewind 9 (Section 8) |
+| 18 | Part 2 divider | 49 | Rewind 10 (Section 10) |
+| 19 | Rewind 1 (Section 1) | 50 | Rewind 11 (Section 11) |
+| 20 | Rewind 2 (Section 2) | 51 | Rewind 12 (Section 12, pulling) |
+| 21 | Rewind 3 (Section 3) | 52 | Rewind 13 (Section 12, deleting the branch) |
+| 22 | Rewind 4 (Section 4) | 53 | Rewind 14 (Section 12, cloning) |
+| 23 | Rewind 5 (Conventional Commits) | 54 | Draw it: Part 3 |
+| 24 | Draw it: Part 1 | 55 | Model answer: fast-forward and merge commit |
+| 25 | Model answer: Part 1 | 56 | Model answer: squash merge |
+| 26 | Section 5: An empty GitHub repository | 57 | Troubleshooting |
+| 27 | Signing in to GitHub | 58 | Optional: Undo commands |
+| 28 | Section 6: Linking and pushing | 59 | Optional: contributing through a fork |
+| 29 | Your turn: Part 2 | 60 | Recap and next steps |
+| 30 | Break | 61 | Questions |
+| 31 | Part 3 divider |  |  |
 
 Checkpoint facilitation:
 
-- **Warm-up.** After the overview slides, show slide 6 so everyone can join the Mentimeter with the code or QR code. Run the self-assessment (Mentimeter slides 2 to 6), then the warm-up question on Mentimeter slide 7 while deck slide 7 is on screen, and show its leaderboard on Mentimeter slide 8. Then park Mentimeter on slide 9 until Part 2. The warm-up is not one of the 13 Rewinds.
-- **Rewind.** Rewinds run in batches at the start of the next part, so each question covers an earlier part than the one you are about to teach. Run Rewinds 1 to 5 at the start of Part 2, 6 and 7 at the start of Part 3, and 8 to 13 in the wrap-up. This is delayed retrieval practice and never a check on what you just taught. Keep the Mentimeter tab shared for the whole batch and open each question in turn. Each question has a 15-second answer timer. When it ends, show the result and say the answer in one sentence. The answer and the misconception it targets are in the speaker notes and in [quiz-questions.md](quiz-questions.md). The deck's Rewind slides are the backup if Mentimeter fails, and they show no answer.
-- **Draw it.** Share the Teams whiteboard and give everyone the time box on the slide to add to one drawing. Suggest each person takes one piece, such as one area or one step. Then ask two or three people to explain their piece, fix anything wrong together, and show the model answer on the next slide. If the group prefers, each person can draw their own version in a separate part of the board and explain it instead. Rewind 12 asks why `git branch -d` warns after a squash merge, so use the Part 3 drawing to show it.
-- **Leaderboard.** The Mentimeter has a leaderboard slide after the warm-up and after each batch, the last one at the end (slides 8, 15, 19 and 27). Each comes from the Add leaderboard switch on the question before it, and every other question has the switch off. Park on the "Back to the workshop" text slide between batches so the next questions are not shown early.
+- **Warm-up.** After the overview slides, show slide 6 so everyone can join the Mentimeter with the code or QR code. Run the self-assessment (Mentimeter slides 2 to 6), then the warm-up question on Mentimeter slide 7 while deck slide 7 is on screen, and show its leaderboard on Mentimeter slide 8. Then park Mentimeter on slide 9 until Part 2. The warm-up is not one of the 14 Rewinds.
+- **Rewind.** Rewinds run in batches at the start of the next part, so each question covers an earlier part than the one you are about to teach. Run Rewinds 1 to 5 at the start of Part 2, 6 and 7 at the start of Part 3, and 8 to 14 in the wrap-up. This is delayed retrieval practice and never a check on what you just taught. Keep the Mentimeter tab shared for the whole batch and open each question in turn. Each question has a 15-second answer timer. When it ends, show the result and say the answer in one sentence. The answer and the misconception it targets are in the speaker notes and in [quiz-questions.md](quiz-questions.md). The deck's Rewind slides are the backup if Mentimeter fails, and they show no answer.
+- **Draw it.** Share the Teams whiteboard and give everyone the time box on the slide to add to one drawing. Suggest each person takes one piece, such as one area or one step. Then ask two or three people to explain their piece, fix anything wrong together, and show the model answer on the next slide. If the group prefers, each person can draw their own version in a separate part of the board and explain it instead. Rewind 13 asks why `git branch -d` warns after a squash merge, so use the Part 3 drawing to show it.
+- **Leaderboard.** The Mentimeter has a leaderboard slide after the warm-up and after each batch, the last one at the end (slides 8, 15, 19 and 28). Each comes from the Add leaderboard switch on the question before it, and every other question has the switch off. Park on the "Back to the workshop" text slide between batches so the next questions are not shown early.
 
 Facilitation tips:
 
@@ -229,3 +230,5 @@ Links are relative to this `presentation/` folder.
 - Diagrams: [presentation/diagrams/](diagrams/). The `.drawio.svg` files open and edit in [draw.io](https://www.drawio.com).
 - README: [README.md](../README.md)
 - Workshop repository for attendees to read or download: [github.com/Revolution-Data-Platforms/Introduction-to-Git-Workshop](https://github.com/Revolution-Data-Platforms/Introduction-to-Git-Workshop)
+
+
