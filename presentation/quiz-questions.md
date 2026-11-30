@@ -29,7 +29,7 @@ The text slides give you a safe place to stop between batches, so the next quest
 
 ## Warm-up question
 
-The self-assessment includes a teaser, "What best describes a Git commit?" (Mentimeter slide 7, straight after the self-assessment). Deck slide 7 shows the same question with four options, A to D. Keep the Mentimeter version to the same four options. The answer is in the [answer key](#answer-key).
+The self-assessment includes a teaser, "What best describes a Git commit?" (Mentimeter slide 7, straight after the self-assessment). Deck slide 9 shows the same question with four options, A to D. Keep the Mentimeter version to the same four options. The answer is in the [answer key](#answer-key).
 
 ## Rebuilding the Mentimeter quiz
 
@@ -68,7 +68,7 @@ The questions show no answers, so you can share or project this list. The answer
 
 ### Question 1: Section 1
 
-Deck slide 19. Run at the start of Part 2.
+Deck slide 21. Run at the start of Part 2.
 
 **Why does Git need your name and email?**
 
@@ -79,7 +79,7 @@ Deck slide 19. Run at the start of Part 2.
 
 ### Question 2: Section 2
 
-Deck slide 20. Run at the start of Part 2.
+Deck slide 22. Run at the start of Part 2.
 
 **You delete the hidden `.git` folder. What happens?**
 
@@ -90,7 +90,7 @@ Deck slide 20. Run at the start of Part 2.
 
 ### Question 3: Section 3
 
-Deck slide 21. Run at the start of Part 2.
+Deck slide 23. Run at the start of Part 2.
 
 **You edit `main.py` after `git add main.py`. Is the new edit staged?**
 
@@ -101,7 +101,7 @@ Deck slide 21. Run at the start of Part 2.
 
 ### Question 4: Section 4
 
-Deck slide 22. Run at the start of Part 2.
+Deck slide 24. Run at the start of Part 2.
 
 **You changed two files but staged only one. What goes in the commit?**
 
@@ -112,7 +112,7 @@ Deck slide 22. Run at the start of Part 2.
 
 ### Question 5: Conventional Commits
 
-Deck slide 23. Run at the start of Part 2.
+Deck slide 25. Run at the start of Part 2.
 
 **In `feat(calculator): accept user input`, what does `feat` tell you?**
 
@@ -123,7 +123,7 @@ Deck slide 23. Run at the start of Part 2.
 
 ### Question 6: Section 5
 
-Deck slide 32. Run at the start of Part 3.
+Deck slide 34. Run at the start of Part 3.
 
 **Why create the GitHub repository empty?**
 
@@ -134,7 +134,7 @@ Deck slide 32. Run at the start of Part 3.
 
 ### Question 7: Section 6
 
-Deck slide 33. Run at the start of Part 3.
+Deck slide 35. Run at the start of Part 3.
 
 **After `git push`, what is on GitHub?**
 
@@ -145,7 +145,7 @@ Deck slide 33. Run at the start of Part 3.
 
 ### Question 8: Section 7
 
-Deck slide 47. Run at the wrap-up.
+Deck slide 49. Run at the wrap-up.
 
 **What is a branch?**
 
@@ -156,7 +156,7 @@ Deck slide 47. Run at the wrap-up.
 
 ### Question 9: Section 8
 
-Deck slide 48. Run at the wrap-up.
+Deck slide 50. Run at the wrap-up.
 
 **You commit on the feature branch. What happens to `main`?**
 
@@ -167,7 +167,7 @@ Deck slide 48. Run at the wrap-up.
 
 ### Question 10: Section 10
 
-Deck slide 49. Run at the wrap-up.
+Deck slide 51. Run at the wrap-up.
 
 **What does opening a pull request do?**
 
@@ -178,7 +178,7 @@ Deck slide 49. Run at the wrap-up.
 
 ### Question 11: Section 11
 
-Deck slide 50. Run at the wrap-up.
+Deck slide 52. Run at the wrap-up.
 
 **`main` has not moved since you branched, and you run `git merge` on the command line. What happens?**
 
@@ -189,7 +189,7 @@ Deck slide 50. Run at the wrap-up.
 
 ### Question 12: Section 12
 
-Deck slide 51. Run at the wrap-up.
+Deck slide 53. Run at the wrap-up.
 
 **You merged your pull request on GitHub. How do you get the merge into `main` on your computer?**
 
@@ -200,7 +200,7 @@ Deck slide 51. Run at the wrap-up.
 
 ### Question 13: Section 12
 
-Deck slide 52. Run at the wrap-up.
+Deck slide 54. Run at the wrap-up.
 
 **Why does `git branch -d` warn after a squash merge?**
 
@@ -211,7 +211,7 @@ Deck slide 52. Run at the wrap-up.
 
 ### Question 14: Section 12
 
-Deck slide 53. Run at the wrap-up.
+Deck slide 55. Run at the wrap-up.
 
 **You clone your repository on a second computer. What do you get?**
 
