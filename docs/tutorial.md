@@ -28,7 +28,7 @@ If you use `python3` or `py` on your computer, substitute it wherever the tutori
 
 ## How to Use This Tutorial
 
-Keep this page open in your browser next to your terminal. Type each command yourself, then compare your output with the Expected Output under it. Copy only fiddly items such as URLs and email addresses. When you get stuck, the Troubleshooting table is at the end of this tutorial.
+Keep this page open in your browser next to your terminal. Type each command yourself, then compare your output with the Expected Output under it. Copy only fiddly items such as URLs, email addresses and the Section 8 code. When you get stuck, the Troubleshooting table is at the end of this tutorial.
 
 Work in a new folder of your own. Section 2 creates `git-workshop-demo` and Section 5 creates an empty GitHub repository under your own account. Do not work through the exercises inside a copy of the workshop repository. You only clone the workshop repository for the optional fork appendix at the end.
 
@@ -60,7 +60,7 @@ Optional: if you do not want your personal email in public commits, use your Git
 
 ### Expected Output
 
-`git config --global --list` shows `user.name`, `user.email` and `init.defaultBranch=main`. It may show other settings too.
+`git config --global --list` shows `user.name`, `user.email` and `init.defaultbranch=main`. Git prints setting names in lowercase. It may show other settings too.
 
 ### Key Concepts
 
@@ -111,16 +111,24 @@ Git tracks files through three areas: the working directory, the staging area an
 
 ### Create the File
 
-Create `main.py` in the `git-workshop-demo` folder with your editor and add exactly this:
+Create `main.py` in the `git-workshop-demo` folder with your editor.
+
+**Git Bash, macOS or Linux**
 
 ```bash
-# Open the new file in an editor
+# Open the new file in an editor (VS Code works too: code main.py)
 nano main.py
-# VS Code works too: code main.py
-# Notepad works too: notepad main.py
 ```
 
-Then add exactly this content:
+**Windows PowerShell**
+
+```powershell
+# nano does not work in PowerShell. Use VS Code or Notepad.
+code main.py
+# Or: notepad main.py
+```
+
+Add exactly this content, then save the file:
 
 ```python
 # Simple Calculator
@@ -239,7 +247,7 @@ All five run past 50 characters. That is acceptable because they stay under the 
 
 Older commits in the same repository were written before it adopted the standard. For example, "Add section numbering to workshop content for better navigation" and "Standardise sections". Which type would each get? Take a moment to decide: both are `docs`, because they only change the tutorial text.
 
-Clone the workshop repository and run `git log --oneline` to see the whole history for yourself.
+Open the workshop repository's commits page on GitHub to see the whole history for yourself.
 
 ## Section 5: Create a GitHub Repository and Sign In (5 of 12)
 
@@ -287,6 +295,8 @@ Classic tokens with the `repo` scope also still work, but they cover all your re
 ssh-keygen -t ed25519 -C "your.email@example.com"
 ```
 
+If `ssh-keygen` says the file already exists and asks `Overwrite (y/n)?`, type `n`. You already have a key, so use it in the steps below. Overwriting it would break anything else that uses that key.
+
 **Git Bash, macOS or Linux**
 
 ```bash
@@ -302,14 +312,26 @@ On macOS, copy the key with `pbcopy < ~/.ssh/id_ed25519.pub`. In Git Bash, use `
 
 **Windows PowerShell**
 
+The `ssh-agent` service is turned off on a new Windows install, and turning it on needs administrator rights. Do this once, in a PowerShell window opened with **Run as administrator**:
+
 ```powershell
-# Start the agent. Run Set-Service and the first Start-Service in a PowerShell window opened with Run as administrator:
-# Get-Service ssh-agent | Set-Service -StartupType Automatic
+Get-Service ssh-agent | Set-Service -StartupType Automatic
 Start-Service ssh-agent
+```
+
+Then, in your normal PowerShell window:
+
+```powershell
 ssh-add $env:USERPROFILE\.ssh\id_ed25519
 
 # Copy the public key to the clipboard
 Get-Content $env:USERPROFILE\.ssh\id_ed25519.pub | Set-Clipboard
+```
+
+If you cannot get administrator rights, use Git Credential Manager instead. If Git asks for your key's passphrase on every push, tell Git to use the Windows SSH client, which reads the key from the agent:
+
+```powershell
+git config --global core.sshCommand "C:/Windows/System32/OpenSSH/ssh.exe"
 ```
 
 Then in GitHub, open **Settings > SSH and GPG keys > New SSH key**, paste the public key and save. Test the connection:
@@ -599,6 +621,8 @@ Then confirm the merge.
 
 ### Alternative: Merge on the Command Line
 
+Use this instead of the GitHub merge button, not after it. If you already merged on GitHub, skip to Section 12.
+
 ```bash
 git switch main
 git pull
@@ -606,7 +630,7 @@ git merge feature/refactor-calculator
 git push origin main
 ```
 
-Here `main` has not moved since you made the branch, so Git does a fast-forward. It moves `main` to the branch's latest commit and creates no merge commit. Add `--no-ff` to force a merge commit. When you push, GitHub marks the pull request as merged.
+Here `main` has not moved since you made the branch, so Git does a fast-forward. It moves `main` to the branch's latest commit and creates no merge commit. Add `--no-ff --no-edit` to force a merge commit without opening an editor. When you push, GitHub marks the pull request as merged.
 
 ### Key Concepts
 
@@ -634,6 +658,13 @@ git fetch --prune
 git branch -a
 ```
 
+### `-d` or `-D`?
+
+- `git branch -d` is the safe delete. Git deletes the branch only when its commits are already in the branch you are on, or in its remote branch (`origin/feature/refactor-calculator`). Otherwise it refuses with "not fully merged", so you cannot lose work by accident.
+- `git branch -D` is short for `git branch --delete --force`. Git deletes the branch even if its commits are not merged anywhere. Use it only after you confirm the pull request is merged.
+- Both delete only the branch on your computer. `git push origin --delete` deletes the branch on GitHub.
+- If you delete a branch by mistake, Git prints its last commit, for example `Deleted branch feature/refactor-calculator (was e92207b)`. Run `git branch feature/refactor-calculator e92207b`, with your own commit ID, to bring it back.
+
 ### Notes
 
 - After a Squash or Rebase merge, your commits are replaced by new ones on `main`. If you run `git branch -d` before `git fetch --prune` (the order above), Git deletes the branch and prints a warning such as "warning: deleting branch 'feature/refactor-calculator' that has been merged to 'refs/remotes/origin/feature/refactor-calculator', but not yet merged to HEAD". If the remote-tracking branch is already gone, Git refuses instead with "error: the branch 'feature/refactor-calculator' is not fully merged". Both are expected. Confirm the PR shows as merged on GitHub, and if Git refused, use `git branch -D feature/refactor-calculator`.
@@ -648,12 +679,12 @@ git branch -a
 | Message or symptom | Cause | Fix |
 | --- | --- | --- |
 | `error: src refspec main does not match any` | No commit exists on a branch called main, or your branch has a different name (for example master). | Run `git status` and `git log --oneline`. Make a commit if there is none. Run `git branch -M main`, then push again. |
-| `error: remote origin already exists` | You already ran `git remote add origin`. | Run `git remote set-url origin <url>` to change the URL. |
+| `error: remote origin already exists` | You already ran `git remote add origin`. | Change the URL with `git remote set-url origin` followed by your URL, for example `git remote set-url origin https://github.com/you/git-workshop-demo.git`. |
 | `Updates were rejected` or `failed to push some refs` on the first push | The GitHub repository was created with a README, so it has a commit you do not have. | Run `git pull --rebase origin main`, then `git push -u origin main`. |
 | Password authentication rejected, or `Authentication failed` | GitHub does not accept account passwords for Git. | Sign in through Git Credential Manager, or paste a personal access token as the password, or use SSH. |
 | `Permission denied (publickey)` | Your SSH key is not added to GitHub or not loaded in the agent. | Add the public key in GitHub settings, run `ssh-add`, and test with `ssh -T git@github.com`. |
 | `ls -la` in PowerShell: "A parameter cannot be found that matches parameter name 'la'" | `ls` in PowerShell is an alias for `Get-ChildItem`. | Use `Get-ChildItem -Force`, or run the command in Git Bash. |
-| `error: the branch '<branch>' is not fully merged` | Squash or Rebase merge created new commits on `main`, so Git cannot see that the branch was merged. | Confirm the PR shows as merged on GitHub, then use `git branch -D <branch>`. |
+| `error: the branch '<branch>' is not fully merged` | Squash or Rebase merge created new commits on `main`, and the remote branch is already deleted or pruned, so Git cannot see that the branch was merged. | Confirm the PR shows as merged on GitHub, then use `git branch -D` with the branch name, for example `git branch -D feature/refactor-calculator`. |
 | `error: unable to delete 'branch': remote ref does not exist` | The remote branch is already deleted. | Run `git fetch --prune`. |
 | Your branch is called `master` | Git is older than 2.28 or `init.defaultBranch` is not set. | Run `git branch -M main`. Update Git and set `init.defaultBranch`. |
 
