@@ -8,7 +8,7 @@ The deck includes spaced retrieval checkpoints: 13 "Rewind" questions and 3 "Dra
 
 | Format | Length | Deck | Attendee activity | Presenter activity |
 | --- | --- | --- | --- | --- |
-| Full workshop: hands-on, remote | About 2.5 hours including three short breaks, in a 3 hour booking | `presentation/introduction-to-git-workshop.pptx` and `presentation/introduction-to-git-workshop.pdf` (59 slides) | Follow `docs/tutorial.md` on their own machine, answer the Rewind questions and draw on a shared whiteboard. | Demo briefly, then let attendees work. Run the checkpoints. |
+| Full workshop: hands-on, remote | About 2.5 hours including three short breaks, in a 3 hour booking | `presentation/introduction-to-git-workshop.pptx` and `presentation/introduction-to-git-workshop.pdf` (60 slides) | Follow `docs/tutorial.md` on their own machine, answer the Rewind questions and draw on a shared whiteboard. | Demo briefly, then let attendees work. Run the checkpoints. |
 
 Deck file paths are relative to the repository root. The deck ships as a PowerPoint file and a PDF.
 
@@ -68,17 +68,17 @@ Each part follows the same pattern: a short demo, then a work block where attend
 | Part 2 work | 0:56 | 20 min | 29 | Attendees do Sections 5 and 6. |
 | Break | 1:16 | 5 min | 30 | Optional. Extend it to 10 minutes if the group is tired, or skip it if you are running late. |
 | Part 3 checkpoints | 1:21 | 9 min | 31 to 35 | Rewinds 6 and 7 (about 2 min) and Draw it: Part 2 (about 7 min). |
-| Part 3 demo | 1:30 | 8 min | 36 to 43 | Branches and merging, the pull request flow and a short demo of Sections 7 to 12. |
-| Part 3 work | 1:38 | 35 min | 44 | Attendees do Sections 7 to 12. |
-| Break | 2:13 | 5 min | 45 | Optional. The last break. Skip it if you are past about 2 hours 30 minutes. |
-| Wrap-up checkpoints | 2:18 | 13 min | 46 to 54 | Rewinds 8 to 13 (about 6 min) and Draw it: Part 3 (about 7 min). |
-| Close | 2:31 | 5 min | 55, 58, 59 | Troubleshooting, recap and questions. Undo commands and the fork route (slides 56 and 57) are optional. |
+| Part 3 demo | 1:30 | 8 min | 36 to 44 | Branches and merging, the pull request flow and a short demo of Sections 7 to 12, ending with cloning your repository. |
+| Part 3 work | 1:38 | 35 min | 45 | Attendees do Sections 7 to 12, including the clone step. |
+| Break | 2:13 | 5 min | 46 | Optional. The last break. Skip it if you are past about 2 hours 30 minutes. |
+| Wrap-up checkpoints | 2:18 | 13 min | 47 to 55 | Rewinds 8 to 13 (about 6 min) and Draw it: Part 3 (about 7 min). |
+| Close | 2:31 | 5 min | 56, 59, 60 | Troubleshooting, recap and questions. Undo commands and the fork route (slides 57 and 58) are optional. |
 
 The plan ends at about 2:36. Start times assume every block uses its full time box.
 
 The blocks add up to about 2 hours 36 minutes, including three 5-minute breaks, which leaves about 24 minutes of the 3 hour booking as buffer. Without the breaks the plan is about 2 hours 21 minutes. The work blocks are 15, 20 and 35 minutes: Part 1 is a few short local commands, Part 2 depends mostly on signing in, and Part 3 has the most steps. The tutorial itself is estimated at 2 to 3 hours of hands-on time, and the work blocks give 70 minutes, so expect people to need more time, especially for signing in and Section 8. Use the buffer to extend a work block rather than cutting a checkpoint, and skip a break first if time is short. Anything unfinished can be completed afterwards with `docs/tutorial.md`.
 
-If you run long, skip the breaks, starting with the last one, and the optional slides 56 and 57, keep all three drawings, and trim the Rewinds to the ones that target the strongest misconceptions (3, 5, 8 and 12).
+If you run long, skip the breaks, starting with the last one, and the optional slides 57 and 58, keep all three drawings, and trim the Rewinds to the ones that target the strongest misconceptions (3, 5, 8 and 12).
 
 Running a part:
 
@@ -86,7 +86,7 @@ Running a part:
 2. Show the "Your turn" slide, start a timer and tell attendees to work through the tutorial. Ask them to type each command themselves and copy only fiddly items such as URLs, email addresses and the Section 8 code. Walk the Teams chat and answer questions.
 3. At the start of the next part, run the Rewind questions about the part before, then the drawing, then the next demo.
 
-The full deck runs to 59 slides in this order:
+The full deck runs to 60 slides in this order:
 
 | Slide | Title | Slide | Title |
 | --- | --- | --- | --- |
@@ -103,23 +103,23 @@ The full deck runs to 59 slides in this order:
 | 11 | Section 1: Your Git identity | 41 | Section 10: Opening a pull request |
 | 12 | Section 2: Creating a repository | 42 | Section 11: Reviewing and merging |
 | 13 | Section 3: Staging files | 43 | Section 12: Cleaning up |
-| 14 | Section 4: Your first commit | 44 | Your turn: Part 3 |
-| 15 | Conventional Commits | 45 | Break |
-| 16 | Your turn: Part 1 | 46 | Rewind 8 (Section 7) |
-| 17 | Break | 47 | Rewind 9 (Section 8) |
-| 18 | Part 2 divider | 48 | Rewind 10 (Section 9) |
-| 19 | Rewind 1 (Section 1) | 49 | Rewind 11 (Section 10) |
-| 20 | Rewind 2 (Section 2) | 50 | Rewind 12 (Section 11) |
-| 21 | Rewind 3 (Section 3) | 51 | Rewind 13 (Section 12) |
-| 22 | Rewind 4 (Section 4) | 52 | Draw it: Part 3 |
-| 23 | Rewind 5 (Conventional Commits) | 53 | Model answer: fast-forward and merge commit |
-| 24 | Draw it: Part 1 | 54 | Model answer: squash merge |
-| 25 | Model answer: Part 1 | 55 | Troubleshooting |
-| 26 | Section 5: An empty GitHub repository | 56 | Optional: Undo commands |
-| 27 | Signing in to GitHub | 57 | Optional: contributing through a fork |
-| 28 | Section 6: Linking and pushing | 58 | Recap and next steps |
-| 29 | Your turn: Part 2 | 59 | Questions |
-| 30 | Break |  |  |
+| 14 | Section 4: Your first commit | 44 | Section 12: Cloning your repository |
+| 15 | Conventional Commits | 45 | Your turn: Part 3 |
+| 16 | Your turn: Part 1 | 46 | Break |
+| 17 | Break | 47 | Rewind 8 (Section 7) |
+| 18 | Part 2 divider | 48 | Rewind 9 (Section 8) |
+| 19 | Rewind 1 (Section 1) | 49 | Rewind 10 (Section 9) |
+| 20 | Rewind 2 (Section 2) | 50 | Rewind 11 (Section 10) |
+| 21 | Rewind 3 (Section 3) | 51 | Rewind 12 (Section 11) |
+| 22 | Rewind 4 (Section 4) | 52 | Rewind 13 (Section 12) |
+| 23 | Rewind 5 (Conventional Commits) | 53 | Draw it: Part 3 |
+| 24 | Draw it: Part 1 | 54 | Model answer: fast-forward and merge commit |
+| 25 | Model answer: Part 1 | 55 | Model answer: squash merge |
+| 26 | Section 5: An empty GitHub repository | 56 | Troubleshooting |
+| 27 | Signing in to GitHub | 57 | Optional: Undo commands |
+| 28 | Section 6: Linking and pushing | 58 | Optional: contributing through a fork |
+| 29 | Your turn: Part 2 | 59 | Recap and next steps |
+| 30 | Break | 60 | Questions |
 
 Checkpoint facilitation:
 
@@ -144,20 +144,26 @@ Attendees work in their own `git-workshop-demo` folder and their own empty GitHu
 
 Work through the tutorial sections in order and run the same commands on your screen. Explain each command once, let the room run it, then move on. Do not narrate every keystroke. Keep your demonstration repository visible while you walk the room, so people can look at it when they hit a problem.
 
+End the Part 3 demo with the clone step on slide 44. From your `git-workshop-demo` folder, go up one level, make a `clone-practice` folder and clone your demonstration repository into it, as if you were on a second computer. Point out that `git log --oneline` shows the same history, that `git remote -v` already lists `origin` without a `git remote add`, and that `git status` says the branch is up to date with `origin/main`. Then say when to clone and when to link: clone a repository you do not have yet, link a folder that already has commits, as in Section 6, and clone only once on each computer, then pull. In PowerShell, `mkdir` also prints a folder listing, which is harmless. If someone sees "destination path 'git-workshop-demo' already exists", they ran `git clone` in the folder that already holds their original repository.
+
 ## 5. Resetting your demonstration repository
 
-1. Delete the local folder.
+1. Delete the local folders. Run these commands in the folder that holds `git-workshop-demo`.
 
 **Git Bash, macOS or Linux**
 
 ```bash
 rm -rf git-workshop-demo
+# Only if you made it in Section 12
+rm -rf clone-practice
 ```
 
 **Windows PowerShell**
 
 ```powershell
 Remove-Item -Recurse -Force git-workshop-demo
+# Only if you made it in Section 12
+Remove-Item -Recurse -Force clone-practice
 ```
 
 2. On GitHub, delete the `git-workshop-demo` repository. Open **Settings**, scroll to **Danger Zone**, select **Delete this repository**, then confirm. Create it again with no README, no `.gitignore` and no licence. Use a new name such as `git-workshop-demo-2` if you prefer to skip the deletion.
@@ -187,7 +193,20 @@ git push origin --delete feature/refactor-calculator
 git fetch --prune
 ```
 
-For the pull request, show the pull request flow diagram slide instead of the GitHub interface. Say that a pull request is the conversation and review step, and that the bare repository stands in for the remote while the network is down. Clean up afterwards.
+For the pull request, show the pull request flow diagram slide instead of the GitHub interface. Say that a pull request is the conversation and review step, and that the bare repository stands in for the remote while the network is down.
+
+To show the clone step, use the bare repository as the URL. Give the new folder a name, because Git would otherwise call it `demo-remote`:
+
+```bash
+cd ..
+mkdir clone-practice
+cd clone-practice
+git clone ../demo-remote.git git-workshop-demo
+cd git-workshop-demo
+git remote -v
+```
+
+Clean up afterwards. Run these commands from your original `git-workshop-demo` folder.
 
 **Git Bash, macOS or Linux**
 

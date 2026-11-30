@@ -52,12 +52,12 @@ Create the same 13 questions in advance under **Polls** in the Teams meeting, us
 | 5 | 23 | Conventional Commits | B |
 | 6 | 32 | Section 5 | D |
 | 7 | 33 | Section 6 | C |
-| 8 | 46 | Section 7 | A |
-| 9 | 47 | Section 8 | A |
-| 10 | 48 | Section 9 | C |
-| 11 | 49 | Section 10 | D |
-| 12 | 50 | Section 11 | B |
-| 13 | 51 | Section 12 | A |
+| 8 | 47 | Section 7 | A |
+| 9 | 48 | Section 8 | A |
+| 10 | 49 | Section 9 | C |
+| 11 | 50 | Section 10 | D |
+| 12 | 51 | Section 11 | B |
+| 13 | 52 | Section 12 | A |
 
 ### Question 1: Section 1
 
@@ -152,7 +152,7 @@ Why: Misconception (A): working files do not sync. Only committed work is pushed
 
 ### Question 8: Section 7
 
-Deck slide 46. Run at the wrap-up.
+Deck slide 47. Run at the wrap-up.
 
 **What is a branch?**
 
@@ -165,7 +165,7 @@ Why: Misconception (B): a branch is not a copy of the files. It is a movable lab
 
 ### Question 9: Section 8
 
-Deck slide 47. Run at the wrap-up.
+Deck slide 48. Run at the wrap-up.
 
 **You commit on the feature branch. What happens to `main`?**
 
@@ -178,7 +178,7 @@ Why: Only the branch you are on moves. Option B is the common mistake.
 
 ### Question 10: Section 9
 
-Deck slide 48. Run at the wrap-up.
+Deck slide 49. Run at the wrap-up.
 
 **You pushed your branch. Has `main` on GitHub changed?**
 
@@ -191,7 +191,7 @@ Why: main on GitHub changes only when someone merges the pull request. GitHub ne
 
 ### Question 11: Section 10
 
-Deck slide 49. Run at the wrap-up.
+Deck slide 50. Run at the wrap-up.
 
 **What does opening a pull request do?**
 
@@ -204,7 +204,7 @@ Why: The push already uploaded the commits (B). A pull request asks for the merg
 
 ### Question 12: Section 11
 
-Deck slide 50. Run at the wrap-up.
+Deck slide 51. Run at the wrap-up.
 
 **`main` has not moved since you branched, and you run `git merge` on the command line. What happens?**
 
@@ -217,7 +217,7 @@ Why: Misconception (A): a merge does not always create a merge commit. When main
 
 ### Question 13: Section 12
 
-Deck slide 51. Run at the wrap-up.
+Deck slide 52. Run at the wrap-up.
 
 **Why does `git branch -d` warn after a squash merge?**
 

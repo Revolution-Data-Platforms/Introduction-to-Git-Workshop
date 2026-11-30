@@ -13,6 +13,7 @@ By the end of this workshop, you will be able to:
 - Create a branch and make changes on it
 - Open, review and merge a pull request
 - Clean up branches afterwards
+- Clone a repository from GitHub
 
 ## Prerequisites
 
@@ -387,7 +388,7 @@ git branch -vv
 
 ### Clone vs Link
 
-Cloning (`git clone`) downloads a copy of an existing remote repository into a new folder and sets up `origin` for you. Linking (`git remote add`) connects a repository you already have to a remote. You are linking here because your folder and commit already exist. Cloning is used in the optional fork appendix.
+Cloning (`git clone`) downloads a copy of an existing remote repository into a new folder and sets up `origin` for you. Linking (`git remote add`) connects a repository you already have to a remote. You are linking here because your folder and commit already exist. You practise cloning your own repository at the end of Section 12, in [Clone Your Repository](#clone-your-repository). The optional fork appendix uses cloning too.
 
 ### Key Concepts
 
@@ -674,6 +675,54 @@ git branch -a
 
 `main` contains your refactored `main.py`. `git branch -a` no longer lists the feature branch locally or on `origin`.
 
+### Clone Your Repository
+
+So far you have linked a folder that you already had. When a repository already exists on GitHub and you do not have it on your computer yet, for example on a second computer or when you join a team, you clone it instead. `git clone` does three things:
+
+- It downloads the whole repository, with every commit in its history.
+- It sets up `origin` to point at the URL you cloned from.
+- It checks out the default branch, `main`, and sets it to track `origin/main`, so `git pull` and `git push` work straight away.
+
+You clone a repository once on each computer. After that, you run `git pull` to get new changes.
+
+Practise by cloning your own repository into a separate folder, as if you were on a second computer. Use the same URL as in Section 6. You can also copy it from the green **Code** button on your repository page on GitHub.
+
+#### Commands to Run
+
+```bash
+# Leave git-workshop-demo and make a separate folder next to it
+cd ..
+mkdir clone-practice
+cd clone-practice
+
+# Clone (replace with your own URL: HTTPS or SSH)
+git clone https://github.com/you/git-workshop-demo.git
+cd git-workshop-demo
+
+git log --oneline
+git remote -v
+git branch -a
+git status
+```
+
+These commands are the same in PowerShell and Git Bash. In PowerShell, `mkdir` also prints a listing of the new folder. This is harmless.
+
+#### Expected Output
+
+- `git clone` prints "Cloning into 'git-workshop-demo'..." and then its progress.
+- `git log --oneline` shows the same commits as `main` in your original folder.
+- `git remote -v` lists `origin` for fetch and push, with the URL you cloned from. You did not run `git remote add`.
+- `git branch -a` lists `main`, `remotes/origin/HEAD -> origin/main` and `remotes/origin/main`. `origin/HEAD` records the default branch on GitHub. The feature branch is not there because you deleted it.
+- `git status` says "Your branch is up to date with 'origin/main'".
+
+You now have two copies of the same repository on your computer, and both are linked to GitHub. Changes move between them only through GitHub: push from one copy, then pull in the other. When you finish, you can delete the `clone-practice` folder. Nothing on GitHub changes.
+
+#### Key Concepts
+
+- Clone a repository that exists on GitHub and that you do not have yet. Link a folder that already has commits with `git remote add`.
+- Clone once on each computer, then use `git pull` to stay up to date.
+- `git clone` names the new folder after the repository, so run it in a folder that does not already have a folder with that name.
+
 ## Troubleshooting
 
 | Message or symptom | Cause | Fix |
@@ -686,6 +735,7 @@ git branch -a
 | `ls -la` in PowerShell: "A parameter cannot be found that matches parameter name 'la'" | `ls` in PowerShell is an alias for `Get-ChildItem`. | Use `Get-ChildItem -Force`, or run the command in Git Bash. |
 | `error: the branch '<branch>' is not fully merged` | Squash or Rebase merge created new commits on `main`, and the remote branch is already deleted or pruned, so Git cannot see that the branch was merged. | Confirm the PR shows as merged on GitHub, then use `git branch -D` with the branch name, for example `git branch -D feature/refactor-calculator`. |
 | `error: unable to delete 'branch': remote ref does not exist` | The remote branch is already deleted. | Run `git fetch --prune`. |
+| `fatal: destination path 'git-workshop-demo' already exists and is not an empty directory` | You ran `git clone` in a folder that already has a `git-workshop-demo` folder, such as the folder where you made your original repository. | Make a separate folder and clone inside it: `mkdir clone-practice`, then `cd clone-practice`, then `git clone` again. Or give the copy a different name, for example `git clone https://github.com/you/git-workshop-demo.git git-workshop-demo-2`. |
 | Your branch is called `master` | Git is older than 2.28 or `init.defaultBranch` is not set. | Run `git branch -M main`. Update Git and set `init.defaultBranch`. |
 
 ## What You Accomplished
@@ -697,6 +747,7 @@ git branch -a
 - Created a branch, made changes and pushed it
 - Opened, reviewed and merged a pull request
 - Cleaned up your branches
+- Cloned your repository into a new folder
 
 ## Additional Git Commands Reference
 
