@@ -763,7 +763,7 @@ You now have two copies of the same repository on your computer, and both are li
 | `error: the branch '<branch>' is not fully merged` | Squash or Rebase merge created new commits on `main`, and the remote branch is already deleted or pruned, so Git cannot see that the branch was merged. | Confirm the PR shows as merged on GitHub, then use `git branch -D` with the branch name, for example `git branch -D feature/refactor-calculator`. |
 | `error: unable to delete 'branch': remote ref does not exist` | The remote branch is already deleted. | Run `git fetch --prune`. |
 | `fatal: destination path 'git-workshop-demo' already exists and is not an empty directory` | You ran `git clone` in a folder that already has a `git-workshop-demo` folder, such as the folder where you made your original repository. | Make a separate folder and clone inside it: `mkdir clone-practice`, then `cd clone-practice`, then `git clone` again. If `clone-practice` already holds a clone from an earlier try, give the new copy a different name instead, for example `git clone https://github.com/you/git-workshop-demo.git git-workshop-demo-2`. |
-| `CONFLICT (content): Merge conflict in main.py` and `Automatic merge failed` | Both branches changed the same lines since they split, so Git cannot choose between them. | Follow the [merge conflict appendix](#appendix-optional-resolve-a-merge-conflict): edit the file, delete the marker lines, then run `git add` and `git commit --no-edit`. To start over, run `git merge --abort`. |
+| `CONFLICT (content): Merge conflict in main.py` and `Automatic merge failed` | Both branches changed the same lines since they split, so Git cannot choose between them. | Follow the [merge conflict appendix](#appendix-optional-resolve-a-merge-conflict): edit the file and delete the marker lines. Then run `git add` with the file name, for example `git add main.py`, and `git commit --no-edit`. To start over, run `git merge --abort`. |
 | Your branch is called `master` | Git is older than 2.28 or `init.defaultBranch` is not set. | Run `git branch -M main`. Update Git and set `init.defaultBranch`. |
 
 ## What You Accomplished
@@ -840,7 +840,7 @@ git branch -D branch-name
 
 ## Appendix: Optional: Resolve a Merge Conflict
 
-This appendix is an intermediate topic and is not part of the main route. Do it after Section 12, in your own `git-workshop-demo` folder.
+This appendix is an intermediate topic and is not part of the main route. Do it after Section 12, in your own `git-workshop-demo` repository. Either copy works: your original folder, or the clone in `clone-practice` where Section 12 ends.
 
 Git merges most changes for you. It stops with a **merge conflict** when both branches changed the same lines since they split, because it cannot tell which version you want. Conflicts are a normal part of working in a team, and you resolve them by editing the file yourself.
 
@@ -953,6 +953,8 @@ git log --oneline --graph
 ```
 
 When Git stops a merge for a conflict, it saves a ready-made message, "Merge branch 'feature/equation-result'". `--no-edit` tells `git commit` to use that message as it is. Without `--no-edit`, Git opens your editor so you can confirm or change it, and on many installs that editor is Vim, which is hard to exit if you have not used it. The default message is fine for a merge.
+
+Because no editor runs, Git also keeps two lines that the editor would normally remove: `# Conflicts:` and the name of the file. `git log` shows them in the merge commit's message. This is normal, and it records which file had the conflict.
 
 VS Code highlights conflicts and shows **Accept Current Change**, **Accept Incoming Change** and **Accept Both Changes** above each one. Current means your branch, `main`, and incoming means the branch you are merging in. These buttons edit the file for you. You still run `git add` and `git commit` afterwards.
 

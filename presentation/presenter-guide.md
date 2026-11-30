@@ -80,7 +80,7 @@ The blocks add up to about 2 hours 37 minutes, including three 5-minute breaks, 
 
 If you run long, skip the breaks, starting with the last one, and the optional slides 58 to 61, keep all three drawings, and trim the Rewinds to the ones that target the strongest misconceptions (3, 5, 8 and 11).
 
-If you have about 15 minutes of buffer left at the close, run the optional merge conflict segment before the recap. Merge conflicts are an intermediate topic, so give it time only after the main route is done. Show slide 60 to explain how two branches that change the same line collide, then slide 61 to show the conflict markers and the fix, in about 5 minutes. Then give attendees about 10 minutes to work through the tutorial appendix "Optional: Resolve a Merge Conflict" in their own `git-workshop-demo` folder. If there is no time, point people to the appendix as follow-up practice.
+If you have about 15 minutes of buffer left at the close, run the optional merge conflict segment before the recap. Merge conflicts are an intermediate topic, so give it time only after the main route is done. Show slide 60 to explain how two branches that change the same line collide, then slide 61 to show the conflict markers and the fix, in about 5 minutes. Then give attendees about 10 minutes to work through the tutorial appendix "Optional: Resolve a Merge Conflict" in either copy of their `git-workshop-demo` repository, the original folder or the clone in `clone-practice`. If there is no time, point people to the appendix as follow-up practice.
 
 Running a part:
 
