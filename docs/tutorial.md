@@ -124,8 +124,9 @@ nano main.py
 **Windows PowerShell**
 
 ```powershell
-# nano does not work in PowerShell. Use VS Code, Notepad++ or Notepad.
+# nano does not work in PowerShell. Use VS Code, Edit, Notepad++ or Notepad.
 code main.py
+# Or, in the terminal: edit main.py (Windows 11 25H2 or newer, or winget install Microsoft.Edit; Ctrl+S saves, Ctrl+Q quits)
 # Or: start notepad++ main.py
 # Or: notepad main.py
 ```
