@@ -78,7 +78,7 @@ The plan ends at about 2:36. Start times assume every block uses its full time b
 
 The blocks add up to about 2 hours 36 minutes, including three 5-minute breaks, which leaves about 24 minutes of the 3 hour booking as buffer. Without the breaks the plan is about 2 hours 21 minutes. The work blocks are 15, 20 and 35 minutes: Part 1 is a few short local commands, Part 2 depends mostly on signing in, and Part 3 has the most steps. The tutorial itself is estimated at 2 to 3 hours of hands-on time, and the work blocks give 70 minutes, so expect people to need more time, especially for signing in and Section 8. Use the buffer to extend a work block rather than cutting a checkpoint, and skip a break first if time is short. Anything unfinished can be completed afterwards with `docs/tutorial.md`.
 
-If you run long, skip the breaks, starting with the last one, and the optional slides 57 and 58, keep all three drawings, and trim the Rewinds to the ones that target the strongest misconceptions (3, 5, 8 and 12).
+If you run long, skip the breaks, starting with the last one, and the optional slides 57 and 58, keep all three drawings, and trim the Rewinds to the ones that target the strongest misconceptions (3, 5, 8 and 11).
 
 Running a part:
 
@@ -108,10 +108,10 @@ The full deck runs to 60 slides in this order:
 | 16 | Your turn: Part 1 | 46 | Break |
 | 17 | Break | 47 | Rewind 8 (Section 7) |
 | 18 | Part 2 divider | 48 | Rewind 9 (Section 8) |
-| 19 | Rewind 1 (Section 1) | 49 | Rewind 10 (Section 9) |
-| 20 | Rewind 2 (Section 2) | 50 | Rewind 11 (Section 10) |
-| 21 | Rewind 3 (Section 3) | 51 | Rewind 12 (Section 11) |
-| 22 | Rewind 4 (Section 4) | 52 | Rewind 13 (Section 12) |
+| 19 | Rewind 1 (Section 1) | 49 | Rewind 10 (Section 10) |
+| 20 | Rewind 2 (Section 2) | 50 | Rewind 11 (Section 11) |
+| 21 | Rewind 3 (Section 3) | 51 | Rewind 12 (Section 12) |
+| 22 | Rewind 4 (Section 4) | 52 | Rewind 13 (Section 12, cloning) |
 | 23 | Rewind 5 (Conventional Commits) | 53 | Draw it: Part 3 |
 | 24 | Draw it: Part 1 | 54 | Model answer: fast-forward and merge commit |
 | 25 | Model answer: Part 1 | 55 | Model answer: squash merge |
@@ -125,7 +125,7 @@ Checkpoint facilitation:
 
 - **Warm-up.** After the overview slides, show slide 6 so everyone can join the Mentimeter with the code or QR code. Run the self-assessment (Mentimeter slides 2 to 6), then the warm-up question on Mentimeter slide 7 while deck slide 7 is on screen, and show its leaderboard on Mentimeter slide 8. Then park Mentimeter on slide 9 until Part 2. The warm-up is not one of the 13 Rewinds.
 - **Rewind.** Rewinds run in batches at the start of the next part, so each question covers an earlier part than the one you are about to teach. Run Rewinds 1 to 5 at the start of Part 2, 6 and 7 at the start of Part 3, and 8 to 13 in the wrap-up. This is delayed retrieval practice and never a check on what you just taught. Keep the Mentimeter tab shared for the whole batch and open each question in turn. Each question has a 15-second answer timer. When it ends, show the result and say the answer in one sentence. The answer and the misconception it targets are in the speaker notes and in [quiz-questions.md](quiz-questions.md). The deck's Rewind slides are the backup if Mentimeter fails, and they show no answer.
-- **Draw it.** Share the Teams whiteboard and give everyone the time box on the slide to add to one drawing. Suggest each person takes one piece, such as one area or one step. Then ask two or three people to explain their piece, fix anything wrong together, and show the model answer on the next slide. If the group prefers, each person can draw their own version in a separate part of the board and explain it instead. Rewind 13 comes just before the Part 3 drawing and asks why `git branch -d` warns after a squash merge, so use the drawing to show it.
+- **Draw it.** Share the Teams whiteboard and give everyone the time box on the slide to add to one drawing. Suggest each person takes one piece, such as one area or one step. Then ask two or three people to explain their piece, fix anything wrong together, and show the model answer on the next slide. If the group prefers, each person can draw their own version in a separate part of the board and explain it instead. Rewind 12 asks why `git branch -d` warns after a squash merge, so use the Part 3 drawing to show it.
 - **Leaderboard.** The Mentimeter has a leaderboard slide after the warm-up and after each batch, the last one at the end (slides 8, 15, 19 and 27). Each comes from the Add leaderboard switch on the question before it, and every other question has the switch off. Park on the "Back to the workshop" text slide between batches so the next questions are not shown early.
 
 Facilitation tips:

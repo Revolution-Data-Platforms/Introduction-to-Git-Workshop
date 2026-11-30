@@ -54,10 +54,10 @@ Create the same 13 questions in advance under **Polls** in the Teams meeting, us
 | 7 | 33 | Section 6 | C |
 | 8 | 47 | Section 7 | A |
 | 9 | 48 | Section 8 | A |
-| 10 | 49 | Section 9 | C |
-| 11 | 50 | Section 10 | D |
-| 12 | 51 | Section 11 | B |
-| 13 | 52 | Section 12 | A |
+| 10 | 49 | Section 10 | D |
+| 11 | 50 | Section 11 | B |
+| 12 | 51 | Section 12 | A |
+| 13 | 52 | Section 12 (cloning) | C |
 
 ### Question 1: Section 1
 
@@ -93,7 +93,7 @@ Deck slide 21. Run at the start of Part 2.
 
 - A. No, only the version you added is staged (correct)
 - B. Yes, Git now tracks the file, so the edit is staged too
-- C. Yes, but only after you save the file
+- C. No, Git locks a file once it is staged
 - D. No, and the version you added is discarded
 
 Why: Misconception (B): staging does not track a file, it stores a snapshot of the version you added. Run `git add` again to stage the new edit. git status shows the file as both staged and not staged.
@@ -106,7 +106,7 @@ Deck slide 22. Run at the start of Part 2.
 
 - A. Both files, because both changed
 - B. Nothing, until every changed file is staged
-- C. Whichever file you edited last
+- C. The staged file, and the other file's changes are lost
 - D. Only the staged file (correct)
 
 Why: A commit takes only what is staged. The other file's changes stay in the working directory for a later commit.
@@ -115,14 +115,14 @@ Why: A commit takes only what is staged. The other file's changes stay in the wo
 
 Deck slide 23. Run at the start of Part 2.
 
-**Which Conventional Commits type fits a typo fix in the README?**
+**In `feat(calculator): accept user input`, what does `feat` tell you?**
 
-- A. fix, because a typo is a mistake
-- B. docs (correct)
-- C. chore
-- D. refactor
+- A. The commit was made on a feature branch
+- B. The change adds new behaviour (correct)
+- C. The part of the code that changed
+- D. The commit is part of a pull request
 
-Why: Misconception (A): fix means a bug in the code, not any kind of mistake. A change that only touches documentation is docs.
+Why: Misconception (A): the type describes what the change does, not where it was made. The Section 8 commit is feat because it adds input handling, even though the branch is called feature/refactor-calculator. C describes the scope, calculator.
 
 ### Question 6: Section 5
 
@@ -172,39 +172,26 @@ Deck slide 48. Run at the wrap-up.
 - A. Nothing, main stays where it was (correct)
 - B. main gets the new commit too
 - C. main is locked until the branch is merged
-- D. Git marks main as out of date
+- D. main catches up when you switch back to it
 
 Why: Only the branch you are on moves. Option B is the common mistake.
 
-### Question 10: Section 9
+### Question 10: Section 10
 
 Deck slide 49. Run at the wrap-up.
-
-**You pushed your branch. Has `main` on GitHub changed?**
-
-- A. Yes, GitHub merges pushed branches into main
-- B. Yes, but only if there are no conflicts
-- C. No, only your branch was uploaded (correct)
-- D. Only after you refresh the page
-
-Why: main on GitHub changes only when someone merges the pull request. GitHub never merges for you (A and B).
-
-### Question 11: Section 10
-
-Deck slide 50. Run at the wrap-up.
 
 **What does opening a pull request do?**
 
 - A. It merges your branch into main
 - B. It uploads your commits to GitHub
-- C. It deletes your branch after review
+- C. It locks main until the review is finished
 - D. It proposes a merge for others to review (correct)
 
 Why: The push already uploaded the commits (B). A pull request asks for the merge and starts the review. Nothing is merged until someone selects merge.
 
-### Question 12: Section 11
+### Question 11: Section 11
 
-Deck slide 51. Run at the wrap-up.
+Deck slide 50. Run at the wrap-up.
 
 **`main` has not moved since you branched, and you run `git merge` on the command line. What happens?**
 
@@ -215,9 +202,9 @@ Deck slide 51. Run at the wrap-up.
 
 Why: Misconception (A): a merge does not always create a merge commit. When main has not moved, git merge on the command line just moves the label forward. GitHub's default merge button is different: it always creates a merge commit.
 
-### Question 13: Section 12
+### Question 12: Section 12
 
-Deck slide 52. Run at the wrap-up.
+Deck slide 51. Run at the wrap-up.
 
 **Why does `git branch -d` warn after a squash merge?**
 
@@ -227,3 +214,16 @@ Deck slide 52. Run at the wrap-up.
 - D. Squash merges leave the branch unpushed
 
 Why: A squash merge adds one new commit to main and leaves your branch commits out of main's history, so Git cannot see that the branch was merged. In the tutorial's order, git branch -d warns and still deletes the branch. If Git refuses with "not fully merged" instead, check the pull request is merged, then use git branch -D.
+
+### Question 13: Section 12 (cloning)
+
+Deck slide 52. Run at the wrap-up.
+
+**You clone your repository on a second computer. What do you get?**
+
+- A. Only the latest version of the files
+- B. An empty repository linked to GitHub
+- C. Every commit, with origin already set (correct)
+- D. A copy that updates whenever GitHub changes
+
+Why: Misconception (A): a clone is not just a download of the files. It has the whole history and an origin remote. Misconception (D): a clone does not stay in sync. It changes only when you pull.
