@@ -220,6 +220,11 @@ Deck slide 53. Run at the wrap-up.
 
 ## Answer key
 
+Spoiler warning: the answers are hidden below. Try the questions first.
+
+<details>
+<summary>Show the answers</summary>
+
 **Warm-up:** A. A snapshot of the project at a point in time.
 
 **Question 1:** B. To record who made each commit.
@@ -278,3 +283,4 @@ A squash merge adds one new commit to main and leaves your branch commits out of
 
 Misconception (A): a clone is not just a download of the files. It has the whole history and an origin remote. Misconception (D): a clone does not stay in sync. It changes only when you pull.
 
+</details>
