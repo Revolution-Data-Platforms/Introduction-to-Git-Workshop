@@ -47,26 +47,24 @@ Create the same 14 questions in advance under **Polls** in the Teams meeting, us
 
 ## Questions in launch order
 
-## Questions in launch order
-
 The questions show no answers, so you can share or project this list. The answers are in the [answer key](#answer-key) at the end.
 
-| Launch order | Deck slide | Mentimeter slide | Covers |
-| --- | --- | --- | --- |
-| 1 | 19 | 11 | Section 1 |
-| 2 | 20 | 12 | Section 2 |
-| 3 | 21 | 13 | Section 3 |
-| 4 | 22 | 14 | Section 4 |
-| 5 | 23 | 15 | Conventional Commits |
-| 6 | 32 | 19 | Section 5 |
-| 7 | 33 | 20 | Section 6 |
-| 8 | 47 | 24 | Section 7 |
-| 9 | 48 | 25 | Section 8 |
-| 10 | 49 | 26 | Section 10 |
-| 11 | 50 | 27 | Section 11 |
-| 12 | 51 | 28 | Section 12 (pulling) |
-| 13 | 52 | 29 | Section 12 (deleting the branch) |
-| 14 | 53 | 30 | Section 12 (cloning) |
+| Launch order | Deck slide | Mentimeter slide | Section | Section title |
+| --- | --- | --- | --- | --- |
+| 1 | 19 | 11 | 1 | Set Up Git Configuration |
+| 2 | 20 | 12 | 2 | Initialize a New Git Repository |
+| 3 | 21 | 13 | 3 | Create and Stage Files |
+| 4 | 22 | 14 | 4 | Make Your First Commit |
+| 5 | 23 | 15 | 4 | Make Your First Commit |
+| 6 | 32 | 19 | 5 | Create a GitHub Repository and Sign In |
+| 7 | 33 | 20 | 6 | Link Your Repository to GitHub and Push |
+| 8 | 47 | 24 | 7 | Create and Switch to a New Branch |
+| 9 | 48 | 25 | 8 | Modify Files and Commit on the Branch |
+| 10 | 49 | 26 | 10 | Create a Pull Request |
+| 11 | 50 | 27 | 11 | Review and Merge the Pull Request |
+| 12 | 51 | 28 | 12 | Clean Up and Pull the Latest Changes |
+| 13 | 52 | 29 | 12 | Clean Up and Pull the Latest Changes |
+| 14 | 53 | 30 | 12 | Clean Up and Pull the Latest Changes |
 
 ### Question 1: Section 1
 
@@ -189,7 +187,7 @@ Deck slide 50. Run at the wrap-up.
 - C. Git refuses, because the branches differ
 - D. Git squashes your commits into one
 
-### Question 12: Section 12 (pulling)
+### Question 12: Section 12
 
 Deck slide 51. Run at the wrap-up.
 
@@ -200,7 +198,7 @@ Deck slide 51. Run at the wrap-up.
 - C. Clone the repository again
 - D. Run git pull on main
 
-### Question 13: Section 12 (deleting the branch)
+### Question 13: Section 12
 
 Deck slide 52. Run at the wrap-up.
 
@@ -211,7 +209,7 @@ Deck slide 52. Run at the wrap-up.
 - C. The branch is already deleted on GitHub
 - D. Squash merges leave the branch unpushed
 
-### Question 14: Section 12 (cloning)
+### Question 14: Section 12
 
 Deck slide 53. Run at the wrap-up.
 

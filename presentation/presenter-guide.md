@@ -213,12 +213,16 @@ Clean up afterwards. Run these commands from your original `git-workshop-demo` f
 
 ```bash
 rm -rf ../demo-remote.git
+# Only if you showed the clone step
+rm -rf ../clone-practice
 ```
 
 **Windows PowerShell**
 
 ```powershell
 Remove-Item -Recurse -Force ../demo-remote.git
+# Only if you showed the clone step
+Remove-Item -Recurse -Force ../clone-practice
 ```
 
 ## 7. Links
@@ -230,5 +234,3 @@ Links are relative to this `presentation/` folder.
 - Diagrams: [presentation/diagrams/](diagrams/). The `.drawio.svg` files open and edit in [draw.io](https://www.drawio.com).
 - README: [README.md](../README.md)
 - Workshop repository for attendees to read or download: [github.com/Revolution-Data-Platforms/Introduction-to-Git-Workshop](https://github.com/Revolution-Data-Platforms/Introduction-to-Git-Workshop)
-
-
