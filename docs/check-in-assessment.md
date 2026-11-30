@@ -93,6 +93,8 @@ You stage only `calculator.py` and then commit with the message `fix(calculator)
 - How do multiple developers share code?
 - What does "origin" represent conceptually?
 
+**Cloning:** You start work on a second computer by cloning your repository from GitHub. What does the new folder contain, and where does `origin` point? When would you clone a repository, and when would you link a folder you already have with `git remote add`?
+
 ---
 
 ## 8. Pull Request Concept and Workflow
