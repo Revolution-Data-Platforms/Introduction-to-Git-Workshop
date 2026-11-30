@@ -6,7 +6,7 @@ A hands-on introduction to Git and GitHub for beginners. You build a small repos
 
 | Format | Length | Slides | Materials |
 | --- | --- | --- | --- |
-| Full workshop: hands-on | 2 to 3 hours | 61 | [Tutorial](docs/tutorial.md), [deck (PPTX)](presentation/introduction-to-git-workshop.pptx) and [deck (PDF)](presentation/introduction-to-git-workshop.pdf) |
+| Full workshop: hands-on | 2 to 3 hours | 63 | [Tutorial](docs/tutorial.md), [deck (PPTX)](presentation/introduction-to-git-workshop.pptx) and [deck (PDF)](presentation/introduction-to-git-workshop.pdf) |
 
 ## How to use these materials
 
@@ -62,6 +62,10 @@ Start with the [tutorial](docs/tutorial.md). When you finish, try the [check-in 
 ## Optional: Fork Route
 
 The tutorial has an appendix on contributing through a fork of this repository. It covers cloning a fork, adding an `upstream` remote and opening a pull request against your own fork. The main route does not need it.
+
+## Optional: Merge Conflicts
+
+Merge conflicts are an intermediate topic. If there is time after Section 12, the tutorial's merge conflict appendix has you create a conflict on purpose in your own `git-workshop-demo` repository, read the conflict markers, resolve them and finish the merge. It also covers `git merge --abort` and fixing a pull request that GitHub reports as conflicting.
 
 ## Repository Contents
 
