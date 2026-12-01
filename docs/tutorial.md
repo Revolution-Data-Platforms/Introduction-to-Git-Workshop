@@ -639,6 +639,8 @@ Select the merge button and choose one of the three options:
 | Squash and merge | All commits are combined into one new commit on main. |
 | Rebase and merge | Each commit is replayed onto main as a new commit, with no merge commit. |
 
+![Diagram of the three merge options for the same pull request: before merging, main has commits A, B and E and the feature branch has C and D; Create a merge commit adds M with parents E and D; Squash and merge adds one new commit S and leaves C and D out of main's history; Rebase and merge copies C and D onto E as new commits C′ and D′](../presentation/diagrams/merge-options.drawio.svg)
+
 Then confirm the merge.
 
 ### Alternative: Merge on the Command Line
