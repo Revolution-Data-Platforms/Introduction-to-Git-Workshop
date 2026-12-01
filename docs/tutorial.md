@@ -98,9 +98,17 @@ ls -la
 Get-ChildItem -Force
 ```
 
+Then check which branch you are on:
+
+```bash
+git status
+```
+
 ### Expected Output
 
-Git reports that it initialized an empty repository. The folder listing includes a `.git` folder.
+- Git reports that it initialized an empty repository.
+- The folder listing includes a `.git` folder.
+- `git status` says "On branch main" and "No commits yet". If it says `master` instead, carry on: Section 6 renames the branch with `git branch -M main`.
 
 ### Key Concepts
 
@@ -170,6 +178,7 @@ A file moves through four states: untracked, unmodified, modified and staged.
 ### Key Concepts
 
 - The staging area lets you choose exactly what goes into the next commit.
+- `git add` stages the file as it is at that moment. If you edit it again afterwards, the staging area still holds the version you added, and `git status` lists the file under both "Changes to be committed" and "Changes not staged for commit". Run `git add` again to stage the new edit.
 - `git add .` stages every change in the current folder. Check `git status` first so you know what that includes.
 
 ## Section 4: Make Your First Commit (4 of 12)
@@ -406,6 +415,15 @@ git branch -vv
 
 Cloning (`git clone`) downloads a copy of an existing remote repository into a new folder and sets up `origin` for you. Linking (`git remote add`) connects a repository you already have to a remote. You are linking here because your folder and commit already exist. You practise cloning your own repository at the end of Section 12, in [Clone Your Repository](#clone-your-repository). The optional fork appendix uses cloning too.
 
+### origin/main, git fetch and git pull
+
+`git branch -vv` shows `main` tracking `origin/main`. `origin/main` is a remote-tracking branch: your computer's note of where `main` was on GitHub the last time Git checked. Git updates it when you push, fetch or pull. It does not change by itself when someone else pushes to GitHub.
+
+- `git fetch` downloads new commits from GitHub and moves `origin/main` to match. Your own `main` and your files stay as they are.
+- `git pull` runs `git fetch` and then merges `origin/main` into your current branch, so it moves `main` too and updates your files.
+
+Use `git fetch` when you want to see what changed on GitHub before you take it, and `git pull` to bring your branch up to date in one step. You use `git pull` in Section 12.
+
 ### Key Concepts
 
 - `origin` is the default name for your main remote.
@@ -413,7 +431,7 @@ Cloning (`git clone`) downloads a copy of an existing remote repository into a n
 
 ## Section 7: Create and Switch to a New Branch (7 of 12)
 
-A branch is a separate line of work. Changes on a branch do not affect `main` until you merge them.
+A branch is a separate line of work. Git stores it as a label that points to a commit, and the label moves forward each time you commit on that branch. Changes on a branch do not affect `main` until you merge them.
 
 ![Diagram of a feature branch splitting from main and later merging back](../presentation/diagrams/branch-and-merge.drawio.svg)
 
