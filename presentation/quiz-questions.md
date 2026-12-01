@@ -51,20 +51,20 @@ The questions show no answers, so you can share or project this list. The answer
 
 | Launch order | Deck slide | Mentimeter slide | Section | Section title |
 | --- | --- | --- | --- | --- |
-| 1 | 19 | 11 | 1 | Set Up Git Configuration |
-| 2 | 20 | 12 | 2 | Initialize a New Git Repository |
-| 3 | 21 | 13 | 3 | Create and Stage Files |
-| 4 | 22 | 14 | 4 | Make Your First Commit |
-| 5 | 23 | 15 | 4 | Make Your First Commit |
-| 6 | 32 | 19 | 5 | Create a GitHub Repository and Sign In |
-| 7 | 33 | 20 | 6 | Link Your Repository to GitHub and Push |
-| 8 | 47 | 24 | 7 | Create and Switch to a New Branch |
-| 9 | 48 | 25 | 8 | Modify Files and Commit on the Branch |
-| 10 | 49 | 26 | 10 | Create a Pull Request |
-| 11 | 50 | 27 | 11 | Review and Merge the Pull Request |
-| 12 | 51 | 28 | 12 | Clean Up and Pull the Latest Changes |
-| 13 | 52 | 29 | 12 | Clean Up and Pull the Latest Changes |
-| 14 | 53 | 30 | 12 | Clean Up and Pull the Latest Changes |
+| 1 | 21 | 11 | 1 | Set Up Git Configuration |
+| 2 | 22 | 12 | 2 | Initialize a New Git Repository |
+| 3 | 23 | 13 | 3 | Create and Stage Files |
+| 4 | 24 | 14 | 4 | Make Your First Commit |
+| 5 | 25 | 15 | 4 | Make Your First Commit |
+| 6 | 34 | 19 | 5 | Create a GitHub Repository and Sign In |
+| 7 | 35 | 20 | 6 | Link Your Repository to GitHub and Push |
+| 8 | 50 | 24 | 7 | Create and Switch to a New Branch |
+| 9 | 51 | 25 | 8 | Modify Files and Commit on the Branch |
+| 10 | 52 | 26 | 10 | Create a Pull Request |
+| 11 | 53 | 27 | 11 | Review and Merge the Pull Request |
+| 12 | 54 | 28 | 12 | Clean Up and Pull the Latest Changes |
+| 13 | 55 | 29 | 12 | Clean Up and Pull the Latest Changes |
+| 14 | 56 | 30 | 12 | Clean Up and Pull the Latest Changes |
 
 ### Question 1: Section 1
 
@@ -145,7 +145,7 @@ Deck slide 35. Run at the start of Part 3.
 
 ### Question 8: Section 7
 
-Deck slide 49. Run at the wrap-up.
+Deck slide 50. Run at the wrap-up.
 
 **What is a branch?**
 
@@ -156,7 +156,7 @@ Deck slide 49. Run at the wrap-up.
 
 ### Question 9: Section 8
 
-Deck slide 50. Run at the wrap-up.
+Deck slide 51. Run at the wrap-up.
 
 **You commit on the feature branch. What happens to `main`?**
 
@@ -167,7 +167,7 @@ Deck slide 50. Run at the wrap-up.
 
 ### Question 10: Section 10
 
-Deck slide 51. Run at the wrap-up.
+Deck slide 52. Run at the wrap-up.
 
 **What does opening a pull request do?**
 
@@ -178,7 +178,7 @@ Deck slide 51. Run at the wrap-up.
 
 ### Question 11: Section 11
 
-Deck slide 52. Run at the wrap-up.
+Deck slide 53. Run at the wrap-up.
 
 **`main` has not moved since you branched, and you run `git merge` on the command line. What happens?**
 
@@ -189,7 +189,7 @@ Deck slide 52. Run at the wrap-up.
 
 ### Question 12: Section 12
 
-Deck slide 53. Run at the wrap-up.
+Deck slide 54. Run at the wrap-up.
 
 **You merged your pull request on GitHub. How do you get the merge into `main` on your computer?**
 
@@ -200,7 +200,7 @@ Deck slide 53. Run at the wrap-up.
 
 ### Question 13: Section 12
 
-Deck slide 54. Run at the wrap-up.
+Deck slide 55. Run at the wrap-up.
 
 **Why does `git branch -d` warn after a squash merge?**
 
@@ -211,7 +211,7 @@ Deck slide 54. Run at the wrap-up.
 
 ### Question 14: Section 12
 
-Deck slide 55. Run at the wrap-up.
+Deck slide 56. Run at the wrap-up.
 
 **You clone your repository on a second computer. What do you get?**
 
